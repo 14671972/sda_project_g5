@@ -65,5 +65,5 @@ end_date = "2025-12-31"
 prices_2025 = get_prices(start_date, end_date)
 avg_prices_2025 = daily_avg_price(prices_2025)
 
-with open("data/prices_2025.json", "w") as f:
+with open("../data/raw/prices_2025.json", "w") as f:
     json.dump(avg_prices_2025, f)

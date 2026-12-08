@@ -106,7 +106,7 @@ def history(start, end):
     records = daily_records(data, start, end, True)
     if not records:
         raise RuntimeError('No complete historical forecasts; existing file preserved.')
-    save('historical_weather.json', records)
+    save('../data/raw/historical_weather_2025.json', records)
     print(f'{len(records)}/{days} complete days', flush=True)
 
 

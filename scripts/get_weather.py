@@ -1,7 +1,6 @@
 #!/usr/bin/env python3
 """Open-Meteo daily forecasts and archived 24-hour lead-time forecasts."""
 import argparse
-import bisect
 import json
 import math
 from datetime import date, datetime, timedelta, timezone
@@ -43,11 +42,6 @@ def save(name, data):
     print(f'Saved {path}', flush=True)
 
 
-def beaufort(speed):
-    return bisect.bisect_right([0.3, 1.6, 3.4, 5.5, 8.0, 10.8, 13.9,
-                                17.2, 20.8, 24.5, 28.5, 32.7], speed)
-
-
 def daylight_seconds(day):
     # Approximate astronomical daylight using solar declination and -0.833° horizon.
     decl = math.radians(23.44) * math.sin(2 * math.pi * (284 + day.timetuple().tm_yday) / 365.2422)
@@ -83,7 +77,7 @@ def daily_records(data, start, end, historical):
             result.append(dict(issued_at=None if historical else datetime.now(TZ).isoformat(timespec='seconds'),
                 date=day.isoformat(), sunshine=round(min(100, max(0, sum(sun)/daylight_seconds(day)*100))),
                 temperature_min=round(min(temp), 1), temperature_max=round(max(temp), 1),
-                wind_force=beaufort(mean(wind))))
+                wind_speed=round(mean(wind), 1)))
         day += timedelta(days=1)
     if missing:
         print(f'WARNING: {len(missing)} incomplete days: {", ".join(missing)}', flush=True)

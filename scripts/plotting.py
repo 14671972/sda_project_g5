@@ -1,6 +1,6 @@
 import matplotlib.pyplot as plt
 
-from stats import dates_p, dates_w, prices, prices_v1, sunshine, max_temp, wind_speed
+from stats import dates_p, dates_w, prices, prices_v1, sunshine, max_temp, wind_speed, permutations
 
 # Create plots of weather data
 fig1, ax1 = plt.subplots()

@@ -1,136 +1,206 @@
-#!/usr/bin/env python3
-"""Open-Meteo daily forecasts and archived 24-hour lead-time forecasts."""
-import argparse
+import requests
 import json
-import math
-from datetime import date, datetime, timedelta, timezone
-from pathlib import Path
-from statistics import mean
-from urllib.parse import urlencode
-from urllib.request import urlopen
+import datetime
+import argparse
 from zoneinfo import ZoneInfo
 
-LATITUDE = 52.1008  # De Bilt
-LONGITUDE = 5.1774
-MODEL = 'knmi_harmonie_arome_netherlands'
-TZ = ZoneInfo('Europe/Amsterdam')
-LIVE = 'https://api.open-meteo.com/v1/forecast'
-HISTORY = 'https://previous-runs-api.open-meteo.com/v1/forecast'
-OUT = Path(__file__).resolve().parent
-VARIABLES = ('temperature_2m', 'wind_speed_10m', 'sunshine_duration')
+
+# Get weather forecasts from API
+def get_weather(start_date: str, end_date: str, historical: bool = True) -> list[dict]:
+
+    if historical:
+        url = "https://previous-runs-api.open-meteo.com/v1/forecast"
+        suffix = "_previous_day1"
+    else:
+        url = "https://api.open-meteo.com/v1/forecast"
+        suffix = ""
+
+    params = {
+        "latitude": 52.1008,
+        "longitude": 5.1774,
+        "models": "knmi_harmonie_arome_europe",
+        "start_date": start_date,
+        "end_date": end_date,
+        "timezone": "GMT",
+        "wind_speed_unit": "ms",
+        "hourly": (
+            f"temperature_2m{suffix},"
+            f"wind_speed_10m{suffix},"
+            f"sunshine_duration{suffix}"
+        )
+    }
+
+    result = requests.get(url, params=params, timeout=120)
+    result.raise_for_status()
+
+    return daily_weather(result.json()["hourly"], suffix)
 
 
-def fetch(url, **params):
-    query = dict(latitude=LATITUDE, longitude=LONGITUDE, models=MODEL,
-                 timezone='GMT', wind_speed_unit='ms', **params)
-    print(f'Requesting {url} ...', flush=True)
-    try:
-        with urlopen(url + '?' + urlencode(query), timeout=120) as response:
-            return json.load(response)
-    except Exception as exc:
-        from urllib.error import HTTPError
-        if isinstance(exc, HTTPError):
-            raise RuntimeError(exc.read().decode()) from exc
-        raise
+# Compute daily statistics from hourly forecasts
+def daily_weather(raw_data: dict, suffix: str) -> list[dict]:
+
+    timezone = ZoneInfo("Europe/Amsterdam")
+    days = {}
+
+    # Group hourly forecasts by date
+    for i, time in enumerate(raw_data["time"]):
+
+        timestamp = datetime.datetime.fromisoformat(time)
+        timestamp = timestamp.replace(tzinfo=datetime.timezone.utc)
+
+        day = timestamp.astimezone(timezone).date()
+
+        # Sunshine describes the preceding hour
+        sunshine_day = (
+            timestamp - datetime.timedelta(seconds=1)
+        ).astimezone(timezone).date()
+
+        for date in (day, sunshine_day):
+            if date not in days:
+                days[date] = {
+                    "temperature": [],
+                    "wind_speed": [],
+                    "sunshine": []
+                }
+
+        days[day]["temperature"].append(
+            raw_data[f"temperature_2m{suffix}"][i]
+        )
+
+        days[day]["wind_speed"].append(
+            raw_data[f"wind_speed_10m{suffix}"][i]
+        )
+
+        days[sunshine_day]["sunshine"].append(
+            raw_data[f"sunshine_duration{suffix}"][i]
+        )
+
+    weather = []
+
+    # Calculate daily weather statistics
+    for day in sorted(days):
+
+        temperature = days[day]["temperature"]
+        wind = days[day]["wind_speed"]
+        sunshine = days[day]["sunshine"]
+
+        # Account for daylight saving time
+        start = datetime.datetime.combine(
+            day, datetime.time.min, timezone
+        )
+
+        end = start + datetime.timedelta(days=1)
+
+        hours = int((
+            end.astimezone(datetime.timezone.utc)
+            - start.astimezone(datetime.timezone.utc)
+        ).total_seconds() / 3600)
+
+        # Skip incomplete days
+        if any(len(values) != hours or None in values
+               for values in (temperature, wind, sunshine)):
+            continue
+
+        weather.append({
+            "date": str(day),
+            "temperature_min": round(min(temperature), 1),
+            "temperature_max": round(max(temperature), 1),
+            "wind_speed": round(sum(wind) / len(wind), 1),
+            "sunshine": sum(sunshine)
+        })
+
+    return weather
 
 
-def save(name, data):
-    path = OUT / name
-    temp = path.with_suffix('.tmp')
-    temp.write_text(json.dumps(data, indent=4, allow_nan=False) + '\n')
-    temp.replace(path)
-    print(f'Saved {path}', flush=True)
+# Read command-line arguments
+parser = argparse.ArgumentParser()
+
+parser.add_argument("--start-date", type=datetime.date.fromisoformat)
+parser.add_argument("--end-date", type=datetime.date.fromisoformat)
+parser.add_argument("--days", type=int)
+
+args = parser.parse_args()
 
 
-def daylight_seconds(day):
-    # Approximate astronomical daylight using solar declination and -0.833° horizon.
-    decl = math.radians(23.44) * math.sin(2 * math.pi * (284 + day.timetuple().tm_yday) / 365.2422)
-    lat = math.radians(LATITUDE)
-    cosine = (math.sin(math.radians(-0.833)) - math.sin(lat)*math.sin(decl)) / (math.cos(lat)*math.cos(decl))
-    return 86400 * math.acos(max(-1, min(1, cosine))) / math.pi
+# Determine historical date range
+now = datetime.datetime.now(ZoneInfo("Europe/Amsterdam"))
+yesterday = now.date() - datetime.timedelta(days=1)
+
+end_date = args.end_date or yesterday
+start_date = args.start_date or (
+    end_date - datetime.timedelta(days=(args.days or 365) - 1)
+)
+
+# Validate date range
+if args.days is not None and (args.days < 1 or args.start_date is not None):
+    parser.error("Use positive --days without --start-date")
+
+if start_date > end_date or end_date > yesterday:
+    parser.error("Invalid historical date range")
 
 
-def daily_records(data, start, end, historical):
-    hourly = data['hourly']
-    suffix = '_previous_day1' if historical else ''
-    times = [datetime.fromisoformat(t).replace(tzinfo=timezone.utc) for t in hourly['time']]
-    buckets = {}
-    for i, t in enumerate(times):
-        day = t.astimezone(TZ).date()
-        sunshine_day = (t - timedelta(seconds=1)).astimezone(TZ).date()
-        for field, target in [(VARIABLES[0], day), (VARIABLES[1], day), (VARIABLES[2], sunshine_day)]:
-            if start <= target <= end:
-                bucket = buckets.setdefault(target, {v: [] for v in VARIABLES})
-                bucket[field].append(hourly[field + suffix][i])
-    result = []
-    missing = []
-    day = start
-    while day <= end:
-        a = datetime.combine(day, datetime.min.time(), TZ).astimezone(timezone.utc)
-        b = datetime.combine(day + timedelta(days=1), datetime.min.time(), TZ).astimezone(timezone.utc)
-        expected = int((b-a).total_seconds()/3600)
-        bucket = buckets.get(day, {})
-        if any(len(bucket.get(v, [])) != expected or any(x is None or not math.isfinite(x) for x in bucket.get(v, [])) for v in VARIABLES):
-            missing.append(day.isoformat())
-        else:
-            temp, wind, sun = (bucket[v] for v in VARIABLES)
-            result.append(dict(issued_at=None if historical else datetime.now(TZ).isoformat(timespec='seconds'),
-                date=day.isoformat(), sunshine=round(min(100, max(0, sum(sun)/daylight_seconds(day)*100))),
-                temperature_min=round(min(temp), 1), temperature_max=round(max(temp), 1),
-                wind_speed=round(mean(wind), 1)))
-        day += timedelta(days=1)
-    if missing:
-        print(f'WARNING: {len(missing)} incomplete days: {", ".join(missing)}', flush=True)
-    return result
+# Get historical forecasts
+print(f"Getting historical forecasts from {start_date} to {end_date}")
+
+weather = get_weather(
+    str(start_date - datetime.timedelta(days=1)),
+    str(end_date + datetime.timedelta(days=1))
+)
+
+historical_weather = []
+
+# Keep only requested dates
+for day in weather:
+    if str(start_date) <= day["date"] <= str(end_date):
+        historical_weather.append(day)
 
 
-def forecast():
-    day = datetime.now(TZ).date() + timedelta(days=1)
-    data = fetch(LIVE, hourly=','.join(VARIABLES), forecast_days=3)
-    records = daily_records(data, day, day, False)
-    if not records:
-        raise RuntimeError('Tomorrow forecast incomplete; existing file preserved.')
-    save('forecast.json', records[0])
+# Report missing historical days
+available_dates = [day["date"] for day in historical_weather]
+
+day = start_date
+
+while day <= end_date:
+
+    if str(day) not in available_dates:
+        print(f"WARNING: Missing weather data for {day}")
+
+    day += datetime.timedelta(days=1)
+
+if not historical_weather:
+    raise ValueError("No complete historical forecasts returned")
 
 
-def history(start, end):
-    days = (end - start).days + 1
-    data = fetch(HISTORY, hourly=','.join(v+'_previous_day1' for v in VARIABLES),
-                 start_date=(start-timedelta(days=1)).isoformat(), end_date=(end+timedelta(days=1)).isoformat())
-    records = daily_records(data, start, end, True)
-    if not records:
-        raise RuntimeError('No complete historical forecasts; existing file preserved.')
-    save('../data/raw/historical_weather_2025.json', records)
-    print(f'{len(records)}/{days} complete days', flush=True)
+# Save historical forecasts
+with open("../data/raw/historical_weather_2025.json", "w") as f:
+    json.dump(historical_weather, f, indent=4, allow_nan=False)
 
 
-def main():
-    parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('mode', choices=['forecast', 'history', 'all'], nargs='?', default='all')
-    parser.add_argument('--days', type=int, default=None, help='Number of historical days (default: 365)')
-    parser.add_argument('--start-date', type=date.fromisoformat, help='First forecast target date (YYYY-MM-DD)')
-    parser.add_argument('--end-date', type=date.fromisoformat, help='Last forecast target date (YYYY-MM-DD)')
-    args = parser.parse_args()
-    yesterday = datetime.now(TZ).date() - timedelta(days=1)
-    if args.days is not None and args.days < 1:
-        parser.error('--days must be positive')
-    if (args.start_date is None) != (args.end_date is None):
-        parser.error('Provide both --start-date and --end-date')
-    if args.start_date is not None and args.days is not None:
-        parser.error('Use either --days or an explicit date range, not both')
-    if args.mode == 'forecast' and any(v is not None for v in (args.days, args.start_date, args.end_date)):
-        parser.error('Date range options apply to history or all mode')
-    end = args.end_date or yesterday
-    start = args.start_date or (end - timedelta(days=(args.days or 365)-1))
-    if start > end:
-        parser.error('Start date must not be after end date')
-    if end > yesterday:
-        parser.error('Historical end date must be yesterday or earlier')
-    if args.mode in ('forecast', 'all'):
-        forecast()
-    if args.mode in ('history', 'all'):
-        history(start, end)
+# Get tomorrow's forecast
+tomorrow = now.date() + datetime.timedelta(days=1)
+day_after = tomorrow + datetime.timedelta(days=1)
 
 
-if __name__ == '__main__':
-    main()
+weather_forecast = get_weather(
+    str(now.date()),
+    str(day_after),
+    historical=False
+)
+
+forecast = None
+
+for day in weather_forecast:
+    if day["date"] == str(tomorrow):
+        forecast = day
+
+if forecast is None:
+    raise ValueError("Tomorrow's forecast is incomplete")
+
+forecast["issued_at"] = datetime.datetime.now(
+    ZoneInfo("Europe/Amsterdam")
+).isoformat(timespec="seconds")
+
+
+# Save tomorrow's forecast
+with open("forecast.json", "w") as f:
+    json.dump(forecast, f, indent=4, allow_nan=False)

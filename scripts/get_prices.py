@@ -12,7 +12,7 @@ def get_prices(start_date: str, end_date: str) -> list:
     # Check if request was successfull
     if result.status_code != 200:
         raise Exception(f"{result.status_code}: {result.content}")
-    
+
     json_result = json.loads(result.content)
     raw_data = json_result["data"]
 

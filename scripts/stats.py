@@ -21,7 +21,7 @@ while (start_date <= end_date):
     start_date += delta
 
 # Temporary, hard coded indices of the missing dates
-missing_dates = [216, 218, 308]
+missing_dates = [218, 222, 309, 347, 348, 349, 350, 351]
 
 # Option 1: remove dates that do not have weather data
 prices_v1 = np.delete(prices, missing_dates)

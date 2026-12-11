@@ -1,8 +1,8 @@
 {
-    "date": "2026-12-10",
-    "temperature_min": 6.7,
-    "temperature_max": 10.8,
-    "wind_speed": 5.5,
-    "sunshine": 219.38,
-    "issued_at": "2026-12-09T18:14:09+01:00"
+    "date": "2026-12-12",
+    "temperature_min": 2.4,
+    "temperature_max": 7.3,
+    "wind_speed": 3.1,
+    "sunshine": 5999.96,
+    "issued_at": "2026-12-11T14:29:34+01:00"
 }

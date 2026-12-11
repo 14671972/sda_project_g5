@@ -172,7 +172,7 @@ if not historical_weather:
 
 
 # Save historical forecasts
-with open("../data/raw/historical_weather_2025.json", "w") as f:
+with open("../data/raw/historical_weather_2026.json", "w") as f:
     json.dump(historical_weather, f, indent=4, allow_nan=False)
 
 

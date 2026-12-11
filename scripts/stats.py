@@ -7,7 +7,9 @@ from functions import *
 
 # Convert data from API's to arrays
 dates_p, prices = json_to_arrays("../data/raw/prices_2025.json", ["date", "price"])
+dates_p_2026, prices_2026 = json_to_arrays("../data/raw/prices_2026.json", ["date", "price"])
 dates_w, sunshine, max_temp, wind_speed = json_to_arrays("../data/raw/historical_weather_2025.json", ["date", "sunshine", "temperature_max", "wind_speed"])
+dates_w_2026, sunshine_2026, max_temp_2026, wind_speed_2026 = json_to_arrays("../data/raw/historical_weather_2026.json", ["date", "sunshine", "temperature_max", "wind_speed"])
 
 # Find indices of missing dates in weather data
 missing_dates = []
@@ -22,10 +24,14 @@ while (start_date <= end_date):
 
 # Temporary, hard coded indices of the missing dates
 missing_dates = [218, 222, 309, 347, 348, 349, 350, 351]
+missing_dates_2026 = [95, 96, 97]
 
 # Option 1: remove dates that do not have weather data
 prices_v1 = np.delete(prices, missing_dates)
-
+prices_v1_2026 = np.delete(prices_2026, missing_dates_2026)
+sunshine_2026 = np.delete(sunshine_2026, 327)
+max_temp_2026 = np.delete(max_temp_2026, 327)
+wind_speed_2026 = np.delete(wind_speed_2026, 327)
 
 # COMPUTING CORRELATIONS
 

@@ -36,7 +36,9 @@ def daily_avg_price(prices: dict) -> list[dict]:
 
     # Loop over all datapoints
     for date in prices:
-
+        # Skip data point if there is no price data available
+        if prices[date] is None:
+                        continue
         # Sum the prices of all datapoints on one day and count datapoints
         if date.date() == date_i:
             sum_prices += prices[date]
@@ -67,3 +69,13 @@ avg_prices_2025 = daily_avg_price(prices_2025)
 
 with open("../data/raw/prices_2025.json", "w") as f:
     json.dump(avg_prices_2025, f)
+
+# Get prices from 2026 and store in json file
+start_date = "2026-01-01"
+end_date = "2026-12-10"
+
+prices_2026 = get_prices(start_date, end_date)
+avg_prices_2026 = daily_avg_price(prices_2026)
+
+with open("../data/raw/prices_2026.json", "w") as f:
+    json.dump(avg_prices_2026, f)

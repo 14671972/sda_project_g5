@@ -3,10 +3,7 @@ import csv
 import numpy as np
 from scipy.stats import t, f
 
-# ---------------------------------------------------------------
 # FUNCTIONS
-# ---------------------------------------------------------------
-
 # Import data 
 def json_to_arrays(path, keys):
     with open(path, "r") as file:

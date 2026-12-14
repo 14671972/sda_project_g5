@@ -1,17 +1,26 @@
 import numpy as np
+import matplotlib.pyplot as plt
 
 from sklearn.model_selection import (train_test_split, GridSearchCV, KFold)
 from sklearn.preprocessing import (PolynomialFeatures, StandardScaler)
 from sklearn.pipeline import Pipeline
 from sklearn.linear_model import Ridge
 from sklearn.metrics import (mean_squared_error, r2_score, mean_absolute_error)
-import matplotlib.pyplot as plt
 
-from stats import prices_v1, sunshine, max_temp, wind_speed, prices_v1_2026, sunshine_2026, max_temp_2026, wind_speed_2026
+from stats import run_stats
+
+start_train = "2025-01-01"
+end_train = "2025-12-31"
+start_predict = "2026-01-01"
+end_predict = "2026-11-30"
+
+dates_p_2025, dates_w_2025, prices_2025, prices_v1_2025, sunshine_2025, max_temp_2025, wind_speed_2025, permutations_2025 = run_stats(start_train, end_train)
+dates_p_2026, dates_w_2026, prices_2026, prices_v1_2026, sunshine_2026, max_temp_2026, wind_speed_2026, permutations_2026 = run_stats(start_predict, end_predict)
+
 
 # Create arrays for the input data and desired outcome
-X_2025 = np.column_stack((sunshine, max_temp, wind_speed))
-Y_2025 = prices_v1
+X_2025 = np.column_stack((sunshine_2025, max_temp_2025, wind_speed_2025))
+Y_2025 = prices_v1_2025
 X_2026 = np.column_stack((sunshine_2026, max_temp_2026, wind_speed_2026))
 Y_2026 = prices_v1_2026
 
@@ -71,9 +80,11 @@ intercept = best_model.named_steps["regression"].intercept_
 print("Beta coefficients:", beta)
 print("Intercept:", intercept)
 
-# Temporary, verplaatsen naar plotting.py
-x = range(340)
+# Plot prediction
 fig1, ax1 = plt.subplots()
-ax1.plot(x, Y_2026)
-ax1.plot(x, y_pred, color='red')
+ax1.plot(dates_w_2026, Y_2026)
+ax1.plot(dates_w_2026, y_pred, color='red')
+plt.title("Electricity price predictions for 2026")
+plt.xlabel("date")
+plt.ylabel(u"price (\N{euro sign}/MWh)")
 plt.savefig("../data/processed/predictions_2026.png")

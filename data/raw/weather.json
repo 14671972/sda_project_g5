@@ -1,2347 +1,2557 @@
 [
     {
-        "date": "2026-01-01",
-        "temperature_min": 2.1,
-        "temperature_max": 5.4,
-        "wind_speed": 6.6,
-        "sunshine": 0.23
-    },
-    {
-        "date": "2026-01-02",
-        "temperature_min": 1.0,
-        "temperature_max": 3.8,
-        "wind_speed": 4.9,
-        "sunshine": 0.68
-    },
-    {
-        "date": "2026-01-03",
-        "temperature_min": 0.5,
-        "temperature_max": 3.3,
-        "wind_speed": 4.2,
-        "sunshine": 0.58
-    },
-    {
-        "date": "2026-01-04",
-        "temperature_min": -0.0,
-        "temperature_max": 2.8,
-        "wind_speed": 3.9,
-        "sunshine": 0.44
-    },
-    {
-        "date": "2026-01-05",
-        "temperature_min": -1.9,
-        "temperature_max": 1.4,
-        "wind_speed": 3.7,
-        "sunshine": 3.28
-    },
-    {
-        "date": "2026-01-06",
-        "temperature_min": -3.6,
-        "temperature_max": 2.6,
-        "wind_speed": 3.3,
-        "sunshine": 4.48
-    },
-    {
-        "date": "2026-01-07",
-        "temperature_min": -0.6,
-        "temperature_max": 2.4,
-        "wind_speed": 5.9,
-        "sunshine": 0.0
-    },
-    {
-        "date": "2026-01-08",
-        "temperature_min": 1.0,
-        "temperature_max": 2.9,
-        "wind_speed": 3.5,
-        "sunshine": 0.61
-    },
-    {
-        "date": "2026-01-09",
-        "temperature_min": -1.2,
-        "temperature_max": 3.9,
-        "wind_speed": 5.0,
-        "sunshine": 0.0
-    },
-    {
-        "date": "2026-01-10",
-        "temperature_min": -2.8,
-        "temperature_max": -0.7,
-        "wind_speed": 3.2,
-        "sunshine": 4.28
-    },
-    {
-        "date": "2026-01-11",
-        "temperature_min": -6.6,
-        "temperature_max": 0.0,
-        "wind_speed": 3.8,
-        "sunshine": 6.93
-    },
-    {
-        "date": "2026-01-12",
-        "temperature_min": -0.4,
-        "temperature_max": 5.1,
-        "wind_speed": 4.7,
-        "sunshine": 0.0
-    },
-    {
-        "date": "2026-01-13",
-        "temperature_min": 3.6,
-        "temperature_max": 7.2,
-        "wind_speed": 3.6,
-        "sunshine": 0.0
-    },
-    {
-        "date": "2026-01-14",
-        "temperature_min": 1.1,
-        "temperature_max": 6.7,
-        "wind_speed": 2.4,
-        "sunshine": 6.77
-    },
-    {
-        "date": "2026-01-15",
-        "temperature_min": 4.0,
-        "temperature_max": 8.9,
-        "wind_speed": 4.2,
-        "sunshine": 0.0
-    },
-    {
-        "date": "2026-01-16",
-        "temperature_min": 6.1,
-        "temperature_max": 10.0,
-        "wind_speed": 4.2,
-        "sunshine": 3.73
-    },
-    {
-        "date": "2026-01-17",
-        "temperature_min": 4.4,
-        "temperature_max": 10.1,
-        "wind_speed": 2.6,
-        "sunshine": 6.9
-    },
-    {
-        "date": "2026-01-18",
-        "temperature_min": 1.1,
-        "temperature_max": 8.1,
-        "wind_speed": 2.1,
-        "sunshine": 7.55
-    },
-    {
-        "date": "2026-01-19",
-        "temperature_min": 0.1,
-        "temperature_max": 5.6,
-        "wind_speed": 2.3,
-        "sunshine": 5.23
-    },
-    {
-        "date": "2026-01-20",
-        "temperature_min": -0.0,
-        "temperature_max": 5.7,
-        "wind_speed": 2.7,
-        "sunshine": 7.91
-    },
-    {
-        "date": "2026-01-21",
-        "temperature_min": 1.2,
-        "temperature_max": 6.9,
-        "wind_speed": 4.5,
-        "sunshine": 2.67
-    },
-    {
-        "date": "2026-01-22",
-        "temperature_min": 1.0,
-        "temperature_max": 5.7,
-        "wind_speed": 3.8,
-        "sunshine": 7.48
-    },
-    {
-        "date": "2026-01-23",
-        "temperature_min": 1.9,
-        "temperature_max": 6.9,
-        "wind_speed": 3.8,
-        "sunshine": 6.17
-    },
-    {
-        "date": "2026-01-24",
-        "temperature_min": 0.8,
-        "temperature_max": 6.7,
-        "wind_speed": 3.1,
-        "sunshine": 7.61
-    },
-    {
-        "date": "2026-01-25",
-        "temperature_min": -1.8,
-        "temperature_max": 3.3,
-        "wind_speed": 3.0,
-        "sunshine": 6.0
-    },
-    {
-        "date": "2026-01-26",
-        "temperature_min": -0.8,
-        "temperature_max": 1.8,
-        "wind_speed": 2.3,
-        "sunshine": 0.0
-    },
-    {
-        "date": "2026-01-27",
-        "temperature_min": -0.4,
-        "temperature_max": 2.9,
-        "wind_speed": 3.6,
-        "sunshine": 0.0
-    },
-    {
-        "date": "2026-01-28",
-        "temperature_min": 0.2,
-        "temperature_max": 3.6,
-        "wind_speed": 2.1,
-        "sunshine": 0.05
-    },
-    {
-        "date": "2026-01-29",
-        "temperature_min": -0.2,
-        "temperature_max": 0.9,
-        "wind_speed": 2.1,
-        "sunshine": 0.02
-    },
-    {
-        "date": "2026-01-30",
-        "temperature_min": 0.2,
-        "temperature_max": 4.6,
-        "wind_speed": 3.6,
-        "sunshine": 7.85
-    },
-    {
-        "date": "2026-01-31",
-        "temperature_min": 2.5,
-        "temperature_max": 4.9,
-        "wind_speed": 3.3,
-        "sunshine": 0.0
-    },
-    {
-        "date": "2026-02-01",
-        "temperature_min": 3.1,
-        "temperature_max": 7.4,
-        "wind_speed": 3.0,
-        "sunshine": 3.25
-    },
-    {
-        "date": "2026-02-02",
-        "temperature_min": -0.0,
-        "temperature_max": 5.2,
-        "wind_speed": 4.5,
-        "sunshine": 0.42
-    },
-    {
-        "date": "2026-02-03",
-        "temperature_min": -3.3,
-        "temperature_max": 1.5,
-        "wind_speed": 5.3,
-        "sunshine": 0.19
-    },
-    {
-        "date": "2026-02-04",
-        "temperature_min": 2.2,
-        "temperature_max": 9.4,
-        "wind_speed": 3.6,
-        "sunshine": 6.0
-    },
-    {
-        "date": "2026-02-05",
-        "temperature_min": -0.8,
-        "temperature_max": 4.5,
-        "wind_speed": 4.4,
-        "sunshine": 3.69
-    },
-    {
-        "date": "2026-02-06",
-        "temperature_min": 1.2,
-        "temperature_max": 5.8,
-        "wind_speed": 3.1,
-        "sunshine": 0.0
-    },
-    {
-        "date": "2026-02-07",
-        "temperature_min": 2.5,
-        "temperature_max": 11.2,
-        "wind_speed": 2.7,
-        "sunshine": 7.37
-    },
-    {
-        "date": "2026-02-08",
-        "temperature_min": 2.4,
-        "temperature_max": 9.6,
-        "wind_speed": 2.9,
-        "sunshine": 8.0
-    },
-    {
-        "date": "2026-02-09",
-        "temperature_min": 0.7,
-        "temperature_max": 7.2,
-        "wind_speed": 3.4,
-        "sunshine": 7.82
-    },
-    {
-        "date": "2026-02-10",
-        "temperature_min": 1.2,
-        "temperature_max": 6.0,
-        "wind_speed": 3.3,
-        "sunshine": 0.78
-    },
-    {
-        "date": "2026-02-11",
-        "temperature_min": 5.1,
-        "temperature_max": 9.5,
-        "wind_speed": 2.7,
-        "sunshine": 0.0
-    },
-    {
-        "date": "2026-02-12",
-        "temperature_min": 5.5,
-        "temperature_max": 9.3,
-        "wind_speed": 3.6,
-        "sunshine": 0.61
-    },
-    {
-        "date": "2026-02-13",
-        "temperature_min": 0.6,
-        "temperature_max": 5.6,
-        "wind_speed": 3.6,
-        "sunshine": 6.43
-    },
-    {
-        "date": "2026-02-14",
-        "temperature_min": -1.1,
-        "temperature_max": 3.0,
-        "wind_speed": 3.5,
-        "sunshine": 7.7
-    },
-    {
-        "date": "2026-02-15",
-        "temperature_min": -3.0,
-        "temperature_max": 3.9,
-        "wind_speed": 4.0,
-        "sunshine": 6.43
-    },
-    {
-        "date": "2026-02-16",
-        "temperature_min": 0.5,
-        "temperature_max": 6.8,
-        "wind_speed": 4.0,
-        "sunshine": 0.54
-    },
-    {
-        "date": "2026-02-17",
-        "temperature_min": 2.2,
-        "temperature_max": 5.7,
-        "wind_speed": 4.4,
-        "sunshine": 2.0
-    },
-    {
-        "date": "2026-02-18",
-        "temperature_min": 0.2,
-        "temperature_max": 3.8,
-        "wind_speed": 4.1,
-        "sunshine": 6.86
-    },
-    {
-        "date": "2026-02-19",
-        "temperature_min": 0.6,
-        "temperature_max": 3.3,
-        "wind_speed": 6.3,
-        "sunshine": 1.33
-    },
-    {
-        "date": "2026-02-20",
-        "temperature_min": 0.5,
-        "temperature_max": 8.1,
-        "wind_speed": 4.3,
-        "sunshine": 0.06
-    },
-    {
-        "date": "2026-02-21",
-        "temperature_min": 7.5,
-        "temperature_max": 10.4,
-        "wind_speed": 5.4,
-        "sunshine": 2.91
-    },
-    {
-        "date": "2026-02-22",
-        "temperature_min": 8.7,
-        "temperature_max": 10.4,
-        "wind_speed": 6.3,
-        "sunshine": 0.0
-    },
-    {
-        "date": "2026-02-23",
-        "temperature_min": 7.2,
-        "temperature_max": 10.3,
-        "wind_speed": 6.5,
-        "sunshine": 3.3
-    },
-    {
-        "date": "2026-02-24",
-        "temperature_min": 8.4,
-        "temperature_max": 11.5,
-        "wind_speed": 2.5,
-        "sunshine": 0.0
-    },
-    {
-        "date": "2026-02-25",
-        "temperature_min": 10.4,
-        "temperature_max": 16.6,
-        "wind_speed": 3.0,
-        "sunshine": 9.0
-    },
-    {
-        "date": "2026-02-26",
-        "temperature_min": 8.8,
-        "temperature_max": 15.0,
-        "wind_speed": 3.8,
-        "sunshine": 3.57
-    },
-    {
-        "date": "2026-02-27",
-        "temperature_min": 9.6,
-        "temperature_max": 11.9,
-        "wind_speed": 4.4,
-        "sunshine": 0.21
-    },
-    {
-        "date": "2026-02-28",
-        "temperature_min": 6.6,
-        "temperature_max": 10.7,
-        "wind_speed": 5.8,
-        "sunshine": 1.29
-    },
-    {
-        "date": "2026-03-01",
-        "temperature_min": 2.7,
-        "temperature_max": 11.6,
-        "wind_speed": 4.4,
-        "sunshine": 6.0
-    },
-    {
-        "date": "2026-03-02",
-        "temperature_min": 4.8,
-        "temperature_max": 15.3,
-        "wind_speed": 3.7,
-        "sunshine": 10.0
-    },
-    {
-        "date": "2026-03-03",
-        "temperature_min": 3.2,
-        "temperature_max": 14.5,
-        "wind_speed": 2.3,
-        "sunshine": 10.0
-    },
-    {
-        "date": "2026-03-04",
-        "temperature_min": 6.9,
-        "temperature_max": 15.8,
-        "wind_speed": 2.3,
-        "sunshine": 8.53
-    },
-    {
-        "date": "2026-03-05",
-        "temperature_min": 4.9,
-        "temperature_max": 15.6,
-        "wind_speed": 3.1,
-        "sunshine": 10.0
-    },
-    {
-        "date": "2026-03-06",
-        "temperature_min": 5.4,
-        "temperature_max": 17.9,
-        "wind_speed": 2.2,
-        "sunshine": 9.0
-    },
-    {
-        "date": "2026-03-07",
-        "temperature_min": 6.4,
-        "temperature_max": 14.3,
-        "wind_speed": 2.2,
-        "sunshine": 8.33
-    },
-    {
-        "date": "2026-03-08",
-        "temperature_min": 6.1,
-        "temperature_max": 16.7,
-        "wind_speed": 1.8,
-        "sunshine": 7.37
-    },
-    {
-        "date": "2026-03-09",
-        "temperature_min": 3.9,
-        "temperature_max": 17.3,
-        "wind_speed": 1.4,
-        "sunshine": 9.39
-    },
-    {
-        "date": "2026-03-10",
-        "temperature_min": 4.7,
-        "temperature_max": 11.9,
-        "wind_speed": 2.3,
-        "sunshine": 1.62
-    },
-    {
-        "date": "2026-03-11",
-        "temperature_min": 6.6,
-        "temperature_max": 11.1,
-        "wind_speed": 4.5,
-        "sunshine": 2.1
-    },
-    {
-        "date": "2026-03-12",
-        "temperature_min": 3.9,
-        "temperature_max": 11.1,
-        "wind_speed": 5.7,
-        "sunshine": 8.13
-    },
-    {
-        "date": "2026-03-13",
-        "temperature_min": 5.5,
-        "temperature_max": 9.8,
-        "wind_speed": 6.4,
-        "sunshine": 0.13
-    },
-    {
-        "date": "2026-03-14",
-        "temperature_min": 3.8,
-        "temperature_max": 8.7,
-        "wind_speed": 2.9,
-        "sunshine": 5.97
-    },
-    {
-        "date": "2026-03-15",
-        "temperature_min": 1.4,
-        "temperature_max": 11.1,
-        "wind_speed": 3.2,
-        "sunshine": 9.7
-    },
-    {
-        "date": "2026-03-16",
-        "temperature_min": 5.5,
-        "temperature_max": 10.0,
-        "wind_speed": 4.9,
-        "sunshine": 7.0
-    },
-    {
-        "date": "2026-03-17",
-        "temperature_min": 7.2,
-        "temperature_max": 13.5,
-        "wind_speed": 3.2,
-        "sunshine": 0.94
-    },
-    {
-        "date": "2026-03-18",
-        "temperature_min": 6.1,
-        "temperature_max": 14.4,
-        "wind_speed": 3.6,
-        "sunshine": 10.03
-    },
-    {
-        "date": "2026-03-19",
-        "temperature_min": 3.5,
-        "temperature_max": 16.5,
-        "wind_speed": 2.1,
-        "sunshine": 10.43
-    },
-    {
-        "date": "2026-03-20",
-        "temperature_min": 4.7,
-        "temperature_max": 13.5,
-        "wind_speed": 3.2,
-        "sunshine": 10.88
-    },
-    {
-        "date": "2026-03-21",
-        "temperature_min": 1.5,
-        "temperature_max": 13.1,
-        "wind_speed": 2.7,
-        "sunshine": 9.45
-    },
-    {
-        "date": "2026-03-22",
-        "temperature_min": 3.1,
-        "temperature_max": 15.4,
-        "wind_speed": 2.4,
-        "sunshine": 11.44
-    },
-    {
-        "date": "2026-03-23",
-        "temperature_min": 4.6,
-        "temperature_max": 13.6,
-        "wind_speed": 2.1,
-        "sunshine": 8.62
-    },
-    {
-        "date": "2026-03-24",
-        "temperature_min": 7.2,
-        "temperature_max": 11.5,
-        "wind_speed": 5.2,
-        "sunshine": 0.3
-    },
-    {
-        "date": "2026-03-25",
-        "temperature_min": 3.3,
-        "temperature_max": 10.9,
-        "wind_speed": 6.6,
-        "sunshine": 1.76
-    },
-    {
-        "date": "2026-03-26",
-        "temperature_min": 1.6,
-        "temperature_max": 6.9,
-        "wind_speed": 4.5,
-        "sunshine": 10.98
-    },
-    {
-        "date": "2026-03-27",
-        "temperature_min": 0.3,
-        "temperature_max": 10.2,
-        "wind_speed": 3.6,
-        "sunshine": 8.0
-    },
-    {
-        "date": "2026-03-28",
-        "temperature_min": 4.4,
-        "temperature_max": 9.9,
-        "wind_speed": 3.9,
-        "sunshine": 9.0
-    },
-    {
-        "date": "2026-03-29",
-        "temperature_min": 1.7,
-        "temperature_max": 10.3,
-        "wind_speed": 4.0,
-        "sunshine": 8.05
-    },
-    {
-        "date": "2026-03-30",
-        "temperature_min": 5.8,
-        "temperature_max": 9.2,
-        "wind_speed": 5.7,
-        "sunshine": 4.35
-    },
-    {
-        "date": "2026-03-31",
-        "temperature_min": 2.6,
-        "temperature_max": 10.3,
-        "wind_speed": 2.6,
-        "sunshine": 7.92
-    },
-    {
-        "date": "2026-04-01",
-        "temperature_min": 2.1,
-        "temperature_max": 13.4,
-        "wind_speed": 1.6,
-        "sunshine": 8.29
-    },
-    {
-        "date": "2026-04-02",
-        "temperature_min": 5.8,
-        "temperature_max": 9.7,
-        "wind_speed": 2.9,
-        "sunshine": 0.0
-    },
-    {
-        "date": "2026-04-03",
-        "temperature_min": 1.8,
-        "temperature_max": 10.1,
-        "wind_speed": 4.1,
-        "sunshine": 2.13
-    },
-    {
-        "date": "2026-04-04",
-        "temperature_min": 9.9,
-        "temperature_max": 12.5,
-        "wind_speed": 4.6,
-        "sunshine": 6.56
-    },
-    {
-        "date": "2026-04-05",
-        "temperature_min": null,
-        "temperature_max": null,
-        "wind_speed": null,
-        "sunshine": null
-    },
-    {
-        "date": "2026-04-06",
-        "temperature_min": null,
-        "temperature_max": null,
-        "wind_speed": null,
-        "sunshine": null
-    },
-    {
-        "date": "2026-04-07",
-        "temperature_min": null,
-        "temperature_max": null,
-        "wind_speed": null,
-        "sunshine": null
-    },
-    {
-        "date": "2026-04-08",
-        "temperature_min": 5.6,
-        "temperature_max": 18.6,
-        "wind_speed": 3.1,
-        "sunshine": 12.72
-    },
-    {
-        "date": "2026-04-09",
-        "temperature_min": 7.7,
-        "temperature_max": 22.5,
-        "wind_speed": 3.1,
-        "sunshine": 11.15
-    },
-    {
-        "date": "2026-04-10",
-        "temperature_min": 7.7,
-        "temperature_max": 12.7,
-        "wind_speed": 3.1,
-        "sunshine": 8.29
-    },
-    {
-        "date": "2026-04-11",
-        "temperature_min": 7.1,
-        "temperature_max": 16.4,
-        "wind_speed": 4.5,
-        "sunshine": 5.59
-    },
-    {
-        "date": "2026-04-12",
-        "temperature_min": 3.7,
-        "temperature_max": 14.9,
-        "wind_speed": 3.5,
-        "sunshine": 11.23
-    },
-    {
-        "date": "2026-04-13",
-        "temperature_min": 8.4,
-        "temperature_max": 14.7,
-        "wind_speed": 1.7,
-        "sunshine": 4.59
-    },
-    {
-        "date": "2026-04-14",
+        "date": "2025-01-01",
         "temperature_min": 4.2,
-        "temperature_max": 16.4,
-        "wind_speed": 1.9,
-        "sunshine": 12.98
+        "temperature_max": 7.7,
+        "wind_speed": 9.0,
+        "sunshine": 0.0
     },
     {
-        "date": "2026-04-15",
-        "temperature_min": 4.9,
-        "temperature_max": 18.2,
-        "wind_speed": 3.1,
-        "sunshine": 11.62
-    },
-    {
-        "date": "2026-04-16",
-        "temperature_min": 9.2,
-        "temperature_max": 17.4,
-        "wind_speed": 3.1,
-        "sunshine": 12.85
-    },
-    {
-        "date": "2026-04-17",
-        "temperature_min": 9.0,
-        "temperature_max": 19.8,
-        "wind_speed": 2.1,
-        "sunshine": 8.69
-    },
-    {
-        "date": "2026-04-18",
-        "temperature_min": 8.4,
-        "temperature_max": 14.7,
-        "wind_speed": 2.2,
-        "sunshine": 4.52
-    },
-    {
-        "date": "2026-04-19",
-        "temperature_min": 5.7,
-        "temperature_max": 13.8,
-        "wind_speed": 3.0,
-        "sunshine": 9.05
-    },
-    {
-        "date": "2026-04-20",
-        "temperature_min": 4.8,
-        "temperature_max": 13.2,
-        "wind_speed": 3.3,
-        "sunshine": 10.68
-    },
-    {
-        "date": "2026-04-21",
-        "temperature_min": 4.5,
-        "temperature_max": 15.6,
-        "wind_speed": 3.4,
-        "sunshine": 13.0
-    },
-    {
-        "date": "2026-04-22",
-        "temperature_min": 4.6,
-        "temperature_max": 17.6,
-        "wind_speed": 3.1,
-        "sunshine": 13.04
-    },
-    {
-        "date": "2026-04-23",
-        "temperature_min": 4.3,
-        "temperature_max": 17.1,
-        "wind_speed": 3.2,
-        "sunshine": 12.05
-    },
-    {
-        "date": "2026-04-24",
-        "temperature_min": 5.3,
-        "temperature_max": 16.0,
-        "wind_speed": 2.9,
-        "sunshine": 13.07
-    },
-    {
-        "date": "2026-04-25",
-        "temperature_min": 5.3,
-        "temperature_max": 16.8,
-        "wind_speed": 2.6,
-        "sunshine": 13.03
-    },
-    {
-        "date": "2026-04-26",
-        "temperature_min": 6.0,
-        "temperature_max": 16.7,
-        "wind_speed": 2.4,
-        "sunshine": 13.32
-    },
-    {
-        "date": "2026-04-27",
-        "temperature_min": 6.3,
-        "temperature_max": 17.5,
-        "wind_speed": 2.3,
-        "sunshine": 11.0
-    },
-    {
-        "date": "2026-04-28",
-        "temperature_min": 7.5,
-        "temperature_max": 18.6,
-        "wind_speed": 4.4,
-        "sunshine": 12.55
-    },
-    {
-        "date": "2026-04-29",
-        "temperature_min": 8.0,
-        "temperature_max": 19.1,
-        "wind_speed": 5.0,
-        "sunshine": 13.78
-    },
-    {
-        "date": "2026-04-30",
-        "temperature_min": 8.1,
-        "temperature_max": 20.6,
-        "wind_speed": 4.7,
-        "sunshine": 13.95
-    },
-    {
-        "date": "2026-05-01",
-        "temperature_min": 11.0,
-        "temperature_max": 24.1,
-        "wind_speed": 4.5,
-        "sunshine": 14.08
-    },
-    {
-        "date": "2026-05-02",
-        "temperature_min": 10.0,
-        "temperature_max": 23.4,
+        "date": "2025-01-02",
+        "temperature_min": 1.9,
+        "temperature_max": 6.4,
         "wind_speed": 2.7,
-        "sunshine": 10.98
+        "sunshine": 6.95
     },
     {
-        "date": "2026-05-03",
-        "temperature_min": 14.0,
-        "temperature_max": 19.8,
-        "wind_speed": 2.8,
-        "sunshine": 1.75
+        "date": "2025-01-03",
+        "temperature_min": 0.2,
+        "temperature_max": 5.4,
+        "wind_speed": 3.5,
+        "sunshine": 2.47
     },
     {
-        "date": "2026-05-04",
-        "temperature_min": 13.1,
-        "temperature_max": 18.6,
-        "wind_speed": 2.1,
-        "sunshine": 4.28
+        "date": "2025-01-04",
+        "temperature_min": 0.6,
+        "temperature_max": 3.8,
+        "wind_speed": 2.5,
+        "sunshine": 0.17
     },
     {
-        "date": "2026-05-05",
-        "temperature_min": 9.1,
-        "temperature_max": 17.3,
-        "wind_speed": 3.9,
-        "sunshine": 4.91
+        "date": "2025-01-05",
+        "temperature_min": 0.4,
+        "temperature_max": 10.1,
+        "wind_speed": 5.6,
+        "sunshine": 0.0
     },
     {
-        "date": "2026-05-06",
-        "temperature_min": 9.5,
-        "temperature_max": 16.9,
-        "wind_speed": 3.6,
-        "sunshine": 7.82
+        "date": "2025-01-06",
+        "temperature_min": 5.1,
+        "temperature_max": 10.1,
+        "wind_speed": 8.6,
+        "sunshine": 1.0
     },
     {
-        "date": "2026-05-07",
-        "temperature_min": 5.8,
-        "temperature_max": 16.6,
-        "wind_speed": 2.6,
-        "sunshine": 10.85
-    },
-    {
-        "date": "2026-05-08",
-        "temperature_min": 7.4,
-        "temperature_max": 18.8,
-        "wind_speed": 2.3,
-        "sunshine": 12.08
-    },
-    {
-        "date": "2026-05-09",
-        "temperature_min": 8.7,
-        "temperature_max": 20.3,
-        "wind_speed": 2.3,
-        "sunshine": 14.74
-    },
-    {
-        "date": "2026-05-10",
-        "temperature_min": 8.8,
-        "temperature_max": 18.6,
-        "wind_speed": 4.1,
-        "sunshine": 11.14
-    },
-    {
-        "date": "2026-05-11",
-        "temperature_min": 5.9,
-        "temperature_max": 11.7,
-        "wind_speed": 4.7,
-        "sunshine": 8.19
-    },
-    {
-        "date": "2026-05-12",
-        "temperature_min": 7.6,
-        "temperature_max": 12.9,
-        "wind_speed": 5.3,
-        "sunshine": 7.13
-    },
-    {
-        "date": "2026-05-13",
-        "temperature_min": 6.1,
-        "temperature_max": 12.7,
-        "wind_speed": 3.3,
-        "sunshine": 10.98
-    },
-    {
-        "date": "2026-05-14",
-        "temperature_min": 6.6,
-        "temperature_max": 13.1,
-        "wind_speed": 2.6,
-        "sunshine": 5.14
-    },
-    {
-        "date": "2026-05-15",
-        "temperature_min": 3.6,
-        "temperature_max": 10.7,
-        "wind_speed": 2.9,
-        "sunshine": 1.12
-    },
-    {
-        "date": "2026-05-16",
-        "temperature_min": 6.1,
-        "temperature_max": 13.0,
-        "wind_speed": 2.8,
-        "sunshine": 11.63
-    },
-    {
-        "date": "2026-05-17",
-        "temperature_min": 6.7,
-        "temperature_max": 14.3,
-        "wind_speed": 3.0,
+        "date": "2025-01-07",
+        "temperature_min": 1.7,
+        "temperature_max": 4.9,
+        "wind_speed": 6.1,
         "sunshine": 3.19
     },
     {
-        "date": "2026-05-18",
-        "temperature_min": 9.4,
-        "temperature_max": 15.2,
-        "wind_speed": 2.1,
-        "sunshine": 5.77
-    },
-    {
-        "date": "2026-05-19",
-        "temperature_min": 6.0,
-        "temperature_max": 15.2,
-        "wind_speed": 3.4,
-        "sunshine": 2.04
-    },
-    {
-        "date": "2026-05-20",
-        "temperature_min": 11.5,
-        "temperature_max": 17.3,
-        "wind_speed": 4.5,
-        "sunshine": 5.54
-    },
-    {
-        "date": "2026-05-21",
-        "temperature_min": 11.7,
-        "temperature_max": 21.9,
-        "wind_speed": 2.8,
-        "sunshine": 13.74
-    },
-    {
-        "date": "2026-05-22",
-        "temperature_min": 11.6,
-        "temperature_max": 25.8,
-        "wind_speed": 2.3,
-        "sunshine": 14.57
-    },
-    {
-        "date": "2026-05-23",
-        "temperature_min": 14.9,
-        "temperature_max": 29.7,
-        "wind_speed": 2.5,
-        "sunshine": 14.93
-    },
-    {
-        "date": "2026-05-24",
-        "temperature_min": 15.1,
-        "temperature_max": 27.0,
-        "wind_speed": 2.4,
-        "sunshine": 14.99
-    },
-    {
-        "date": "2026-05-25",
-        "temperature_min": 14.8,
-        "temperature_max": 29.6,
-        "wind_speed": 2.0,
-        "sunshine": 15.0
-    },
-    {
-        "date": "2026-05-26",
-        "temperature_min": 16.5,
-        "temperature_max": 31.8,
-        "wind_speed": 2.1,
-        "sunshine": 15.0
-    },
-    {
-        "date": "2026-05-27",
-        "temperature_min": 15.9,
-        "temperature_max": 24.3,
-        "wind_speed": 3.6,
-        "sunshine": 13.75
-    },
-    {
-        "date": "2026-05-28",
-        "temperature_min": 12.2,
-        "temperature_max": 25.7,
-        "wind_speed": 2.8,
-        "sunshine": 14.0
-    },
-    {
-        "date": "2026-05-29",
-        "temperature_min": 17.6,
-        "temperature_max": 32.1,
-        "wind_speed": 3.1,
-        "sunshine": 9.96
-    },
-    {
-        "date": "2026-05-30",
-        "temperature_min": 15.0,
-        "temperature_max": 28.0,
-        "wind_speed": 2.1,
-        "sunshine": 13.19
-    },
-    {
-        "date": "2026-05-31",
-        "temperature_min": 16.1,
-        "temperature_max": 24.5,
+        "date": "2025-01-08",
+        "temperature_min": 0.8,
+        "temperature_max": 4.9,
         "wind_speed": 3.3,
-        "sunshine": 8.55
+        "sunshine": 7.0
     },
     {
-        "date": "2026-06-01",
-        "temperature_min": 16.4,
-        "temperature_max": 23.3,
+        "date": "2025-01-09",
+        "temperature_min": 1.4,
+        "temperature_max": 5.6,
+        "wind_speed": 2.7,
+        "sunshine": 3.25
+    },
+    {
+        "date": "2025-01-10",
+        "temperature_min": 0.0,
+        "temperature_max": 5.0,
+        "wind_speed": 3.2,
+        "sunshine": 5.78
+    },
+    {
+        "date": "2025-01-11",
+        "temperature_min": -1.7,
+        "temperature_max": 4.9,
+        "wind_speed": 1.7,
+        "sunshine": 3.58
+    },
+    {
+        "date": "2025-01-12",
+        "temperature_min": 0.0,
+        "temperature_max": 5.6,
+        "wind_speed": 1.6,
+        "sunshine": 0.99
+    },
+    {
+        "date": "2025-01-13",
+        "temperature_min": -0.8,
+        "temperature_max": 4.3,
         "wind_speed": 1.9,
-        "sunshine": 7.74
+        "sunshine": 7.24
     },
     {
-        "date": "2026-06-02",
-        "temperature_min": 14.8,
-        "temperature_max": 20.4,
+        "date": "2025-01-14",
+        "temperature_min": -1.2,
+        "temperature_max": 4.0,
+        "wind_speed": 3.2,
+        "sunshine": 0.0
+    },
+    {
+        "date": "2025-01-15",
+        "temperature_min": 4.4,
+        "temperature_max": 7.3,
+        "wind_speed": 1.7,
+        "sunshine": 0.0
+    },
+    {
+        "date": "2025-01-16",
+        "temperature_min": 0.3,
+        "temperature_max": 7.0,
+        "wind_speed": 1.7,
+        "sunshine": 1.0
+    },
+    {
+        "date": "2025-01-17",
+        "temperature_min": -1.5,
+        "temperature_max": 2.2,
+        "wind_speed": 0.9,
+        "sunshine": 1.1
+    },
+    {
+        "date": "2025-01-18",
+        "temperature_min": -1.4,
+        "temperature_max": 3.9,
+        "wind_speed": 1.7,
+        "sunshine": 5.92
+    },
+    {
+        "date": "2025-01-19",
+        "temperature_min": -4.1,
+        "temperature_max": 1.9,
+        "wind_speed": 1.0,
+        "sunshine": 6.8
+    },
+    {
+        "date": "2025-01-20",
+        "temperature_min": -4.1,
+        "temperature_max": 1.4,
+        "wind_speed": 1.5,
+        "sunshine": 2.87
+    },
+    {
+        "date": "2025-01-21",
+        "temperature_min": -0.4,
+        "temperature_max": 4.3,
+        "wind_speed": 2.1,
+        "sunshine": 7.05
+    },
+    {
+        "date": "2025-01-22",
+        "temperature_min": 0.3,
+        "temperature_max": 2.1,
         "wind_speed": 2.6,
-        "sunshine": 2.0
+        "sunshine": 0.0
     },
     {
-        "date": "2026-06-03",
-        "temperature_min": 13.7,
-        "temperature_max": 18.0,
+        "date": "2025-01-23",
+        "temperature_min": 1.8,
+        "temperature_max": 6.1,
         "wind_speed": 4.7,
-        "sunshine": 2.0
+        "sunshine": 2.02
     },
     {
-        "date": "2026-06-04",
-        "temperature_min": 13.1,
-        "temperature_max": 17.1,
+        "date": "2025-01-24",
+        "temperature_min": 3.6,
+        "temperature_max": 8.1,
+        "wind_speed": 6.0,
+        "sunshine": 0.0
+    },
+    {
+        "date": "2025-01-25",
+        "temperature_min": 2.6,
+        "temperature_max": 7.6,
+        "wind_speed": 2.1,
+        "sunshine": 0.25
+    },
+    {
+        "date": "2025-01-26",
+        "temperature_min": 1.0,
+        "temperature_max": 5.8,
+        "wind_speed": 4.2,
+        "sunshine": 7.21
+    },
+    {
+        "date": "2025-01-27",
+        "temperature_min": 4.2,
+        "temperature_max": 10.5,
+        "wind_speed": 6.0,
+        "sunshine": 4.99
+    },
+    {
+        "date": "2025-01-28",
+        "temperature_min": 5.3,
+        "temperature_max": 7.7,
+        "wind_speed": 5.7,
+        "sunshine": 0.03
+    },
+    {
+        "date": "2025-01-29",
+        "temperature_min": 4.9,
+        "temperature_max": 8.1,
+        "wind_speed": 5.1,
+        "sunshine": 2.41
+    },
+    {
+        "date": "2025-01-30",
+        "temperature_min": 3.5,
+        "temperature_max": 7.2,
+        "wind_speed": 2.0,
+        "sunshine": 0.0
+    },
+    {
+        "date": "2025-01-31",
+        "temperature_min": 1.5,
+        "temperature_max": 6.9,
+        "wind_speed": 2.4,
+        "sunshine": 4.41
+    },
+    {
+        "date": "2025-02-01",
+        "temperature_min": -0.5,
+        "temperature_max": 5.9,
+        "wind_speed": 1.6,
+        "sunshine": 7.66
+    },
+    {
+        "date": "2025-02-02",
+        "temperature_min": -2.4,
+        "temperature_max": 4.1,
+        "wind_speed": 1.9,
+        "sunshine": 7.34
+    },
+    {
+        "date": "2025-02-03",
+        "temperature_min": -3.5,
+        "temperature_max": 5.6,
+        "wind_speed": 1.9,
+        "sunshine": 6.27
+    },
+    {
+        "date": "2025-02-04",
+        "temperature_min": 0.6,
+        "temperature_max": 6.3,
+        "wind_speed": 3.4,
+        "sunshine": 0.0
+    },
+    {
+        "date": "2025-02-05",
+        "temperature_min": 2.8,
+        "temperature_max": 9.3,
+        "wind_speed": 2.8,
+        "sunshine": 7.04
+    },
+    {
+        "date": "2025-02-06",
+        "temperature_min": 1.6,
+        "temperature_max": 8.0,
+        "wind_speed": 2.7,
+        "sunshine": 5.25
+    },
+    {
+        "date": "2025-02-07",
+        "temperature_min": 1.7,
+        "temperature_max": 4.1,
+        "wind_speed": 6.2,
+        "sunshine": 0.0
+    },
+    {
+        "date": "2025-02-08",
+        "temperature_min": 1.5,
+        "temperature_max": 8.4,
+        "wind_speed": 4.0,
+        "sunshine": 3.75
+    },
+    {
+        "date": "2025-02-09",
+        "temperature_min": 0.8,
+        "temperature_max": 7.2,
+        "wind_speed": 2.6,
+        "sunshine": 5.15
+    },
+    {
+        "date": "2025-02-10",
+        "temperature_min": 1.3,
+        "temperature_max": 3.0,
+        "wind_speed": 4.8,
+        "sunshine": 0.06
+    },
+    {
+        "date": "2025-02-11",
+        "temperature_min": 0.7,
+        "temperature_max": 3.4,
+        "wind_speed": 4.2,
+        "sunshine": 0.0
+    },
+    {
+        "date": "2025-02-12",
+        "temperature_min": 1.6,
+        "temperature_max": 6.0,
+        "wind_speed": 1.3,
+        "sunshine": 4.25
+    },
+    {
+        "date": "2025-02-13",
+        "temperature_min": -1.1,
+        "temperature_max": 2.9,
+        "wind_speed": 2.8,
+        "sunshine": 5.6
+    },
+    {
+        "date": "2025-02-14",
+        "temperature_min": -2.7,
+        "temperature_max": 3.8,
+        "wind_speed": 1.5,
+        "sunshine": 8.97
+    },
+    {
+        "date": "2025-02-15",
+        "temperature_min": -2.2,
+        "temperature_max": 3.1,
+        "wind_speed": 1.9,
+        "sunshine": 5.1
+    },
+    {
+        "date": "2025-02-16",
+        "temperature_min": -1.8,
+        "temperature_max": 4.1,
+        "wind_speed": 3.5,
+        "sunshine": 8.95
+    },
+    {
+        "date": "2025-02-17",
+        "temperature_min": -3.9,
+        "temperature_max": 3.0,
+        "wind_speed": 2.6,
+        "sunshine": 9.67
+    },
+    {
+        "date": "2025-02-18",
+        "temperature_min": -4.1,
+        "temperature_max": 3.1,
+        "wind_speed": 3.5,
+        "sunshine": 9.74
+    },
+    {
+        "date": "2025-02-19",
+        "temperature_min": -1.7,
+        "temperature_max": 4.2,
+        "wind_speed": 4.8,
+        "sunshine": 8.92
+    },
+    {
+        "date": "2025-02-20",
+        "temperature_min": 0.8,
+        "temperature_max": 9.3,
+        "wind_speed": 3.8,
+        "sunshine": 0.0
+    },
+    {
+        "date": "2025-02-21",
+        "temperature_min": 9.0,
+        "temperature_max": 16.0,
+        "wind_speed": 4.4,
+        "sunshine": 6.58
+    },
+    {
+        "date": "2025-02-22",
+        "temperature_min": 8.1,
+        "temperature_max": 10.9,
+        "wind_speed": 4.3,
+        "sunshine": 0.0
+    },
+    {
+        "date": "2025-02-23",
+        "temperature_min": 6.5,
+        "temperature_max": 13.5,
+        "wind_speed": 4.1,
+        "sunshine": 6.0
+    },
+    {
+        "date": "2025-02-24",
+        "temperature_min": 9.0,
+        "temperature_max": 10.4,
         "wind_speed": 5.5,
-        "sunshine": 3.82
+        "sunshine": 0.0
     },
     {
-        "date": "2026-06-05",
-        "temperature_min": 13.0,
-        "temperature_max": 19.3,
-        "wind_speed": 3.6,
+        "date": "2025-02-25",
+        "temperature_min": 6.8,
+        "temperature_max": 10.7,
+        "wind_speed": 3.3,
+        "sunshine": 1.49
+    },
+    {
+        "date": "2025-02-26",
+        "temperature_min": 4.7,
+        "temperature_max": 10.3,
+        "wind_speed": 3.5,
+        "sunshine": 7.35
+    },
+    {
+        "date": "2025-02-27",
+        "temperature_min": 4.5,
+        "temperature_max": 7.8,
+        "wind_speed": 3.8,
+        "sunshine": 5.9
+    },
+    {
+        "date": "2025-02-28",
+        "temperature_min": 1.7,
+        "temperature_max": 7.8,
+        "wind_speed": 3.3,
+        "sunshine": 5.71
+    },
+    {
+        "date": "2025-03-01",
+        "temperature_min": 1.5,
+        "temperature_max": 8.4,
+        "wind_speed": 2.1,
+        "sunshine": 8.87
+    },
+    {
+        "date": "2025-03-02",
+        "temperature_min": -0.5,
+        "temperature_max": 8.5,
+        "wind_speed": 1.3,
+        "sunshine": 9.39
+    },
+    {
+        "date": "2025-03-03",
+        "temperature_min": -2.0,
+        "temperature_max": 9.7,
+        "wind_speed": 1.1,
         "sunshine": 9.64
     },
     {
-        "date": "2026-06-06",
-        "temperature_min": 11.7,
-        "temperature_max": 19.1,
-        "wind_speed": 3.3,
-        "sunshine": 2.13
+        "date": "2025-03-04",
+        "temperature_min": -1.0,
+        "temperature_max": 10.8,
+        "wind_speed": 1.5,
+        "sunshine": 10.0
     },
     {
-        "date": "2026-06-07",
-        "temperature_min": 13.1,
-        "temperature_max": 18.9,
-        "wind_speed": 4.9,
-        "sunshine": 7.76
+        "date": "2025-03-05",
+        "temperature_min": 0.1,
+        "temperature_max": 14.0,
+        "wind_speed": 2.1,
+        "sunshine": 10.0
     },
     {
-        "date": "2026-06-08",
-        "temperature_min": 13.2,
-        "temperature_max": 21.2,
-        "wind_speed": 3.0,
-        "sunshine": 1.45
+        "date": "2025-03-06",
+        "temperature_min": 1.2,
+        "temperature_max": 14.9,
+        "wind_speed": 2.5,
+        "sunshine": 10.0
     },
     {
-        "date": "2026-06-09",
-        "temperature_min": 12.1,
-        "temperature_max": 17.0,
-        "wind_speed": 4.1,
-        "sunshine": 9.97
-    },
-    {
-        "date": "2026-06-10",
-        "temperature_min": 10.0,
+        "date": "2025-03-07",
+        "temperature_min": 2.7,
         "temperature_max": 16.7,
-        "wind_speed": 3.4,
-        "sunshine": 10.52
+        "wind_speed": 3.0,
+        "sunshine": 10.0
     },
     {
-        "date": "2026-06-11",
-        "temperature_min": 9.5,
-        "temperature_max": 17.5,
+        "date": "2025-03-08",
+        "temperature_min": 4.7,
+        "temperature_max": 18.6,
+        "wind_speed": 2.7,
+        "sunshine": 10.0
+    },
+    {
+        "date": "2025-03-09",
+        "temperature_min": 4.9,
+        "temperature_max": 17.8,
+        "wind_speed": 2.4,
+        "sunshine": 10.2
+    },
+    {
+        "date": "2025-03-10",
+        "temperature_min": 4.0,
+        "temperature_max": 15.8,
+        "wind_speed": 2.5,
+        "sunshine": 9.95
+    },
+    {
+        "date": "2025-03-11",
+        "temperature_min": 4.1,
+        "temperature_max": 8.8,
+        "wind_speed": 2.9,
+        "sunshine": 3.04
+    },
+    {
+        "date": "2025-03-12",
+        "temperature_min": 3.1,
+        "temperature_max": 8.2,
+        "wind_speed": 2.4,
+        "sunshine": 7.36
+    },
+    {
+        "date": "2025-03-13",
+        "temperature_min": 0.6,
+        "temperature_max": 7.3,
+        "wind_speed": 2.2,
+        "sunshine": 7.71
+    },
+    {
+        "date": "2025-03-14",
+        "temperature_min": -0.0,
+        "temperature_max": 6.5,
+        "wind_speed": 2.4,
+        "sunshine": 10.53
+    },
+    {
+        "date": "2025-03-15",
+        "temperature_min": -0.2,
+        "temperature_max": 7.2,
+        "wind_speed": 3.9,
+        "sunshine": 11.0
+    },
+    {
+        "date": "2025-03-16",
+        "temperature_min": -0.4,
+        "temperature_max": 8.9,
+        "wind_speed": 3.0,
+        "sunshine": 10.66
+    },
+    {
+        "date": "2025-03-17",
+        "temperature_min": 2.3,
+        "temperature_max": 9.2,
+        "wind_speed": 3.4,
+        "sunshine": 10.38
+    },
+    {
+        "date": "2025-03-18",
+        "temperature_min": -0.2,
+        "temperature_max": 10.2,
+        "wind_speed": 3.6,
+        "sunshine": 11.13
+    },
+    {
+        "date": "2025-03-19",
+        "temperature_min": 0.3,
+        "temperature_max": 15.3,
+        "wind_speed": 2.8,
+        "sunshine": 11.13
+    },
+    {
+        "date": "2025-03-20",
+        "temperature_min": 2.6,
+        "temperature_max": 18.3,
+        "wind_speed": 2.1,
+        "sunshine": 10.34
+    },
+    {
+        "date": "2025-03-21",
+        "temperature_min": 7.5,
+        "temperature_max": 20.2,
+        "wind_speed": 4.4,
+        "sunshine": 11.03
+    },
+    {
+        "date": "2025-03-22",
+        "temperature_min": 11.6,
+        "temperature_max": 16.3,
+        "wind_speed": 4.0,
+        "sunshine": 0.74
+    },
+    {
+        "date": "2025-03-23",
+        "temperature_min": 10.0,
+        "temperature_max": 16.6,
+        "wind_speed": 2.3,
+        "sunshine": 4.48
+    },
+    {
+        "date": "2025-03-24",
+        "temperature_min": 7.7,
+        "temperature_max": 15.4,
+        "wind_speed": 2.4,
+        "sunshine": 6.29
+    },
+    {
+        "date": "2025-03-25",
+        "temperature_min": 6.4,
+        "temperature_max": 14.1,
+        "wind_speed": 2.9,
+        "sunshine": 6.99
+    },
+    {
+        "date": "2025-03-26",
+        "temperature_min": 5.8,
+        "temperature_max": 13.6,
+        "wind_speed": 2.7,
+        "sunshine": 8.58
+    },
+    {
+        "date": "2025-03-27",
+        "temperature_min": 3.0,
+        "temperature_max": 15.9,
+        "wind_speed": 1.6,
+        "sunshine": 11.99
+    },
+    {
+        "date": "2025-03-28",
+        "temperature_min": 3.4,
+        "temperature_max": 12.0,
+        "wind_speed": 2.7,
+        "sunshine": 4.85
+    },
+    {
+        "date": "2025-03-29",
+        "temperature_min": 4.5,
+        "temperature_max": 12.6,
+        "wind_speed": 3.0,
+        "sunshine": 12.0
+    },
+    {
+        "date": "2025-03-30",
+        "temperature_min": 5.9,
+        "temperature_max": 11.9,
+        "wind_speed": 6.6,
+        "sunshine": 8.08
+    },
+    {
+        "date": "2025-03-31",
+        "temperature_min": 6.3,
+        "temperature_max": 13.0,
+        "wind_speed": 3.8,
+        "sunshine": 11.27
+    },
+    {
+        "date": "2025-04-01",
+        "temperature_min": 2.1,
+        "temperature_max": 14.9,
+        "wind_speed": 3.4,
+        "sunshine": 11.62
+    },
+    {
+        "date": "2025-04-02",
+        "temperature_min": 4.5,
+        "temperature_max": 17.2,
+        "wind_speed": 4.4,
+        "sunshine": 12.0
+    },
+    {
+        "date": "2025-04-03",
+        "temperature_min": 8.1,
+        "temperature_max": 20.2,
+        "wind_speed": 4.2,
+        "sunshine": 12.14
+    },
+    {
+        "date": "2025-04-04",
+        "temperature_min": 8.6,
+        "temperature_max": 22.1,
+        "wind_speed": 2.7,
+        "sunshine": 12.19
+    },
+    {
+        "date": "2025-04-05",
+        "temperature_min": 6.1,
+        "temperature_max": 17.1,
+        "wind_speed": 4.0,
+        "sunshine": 12.23
+    },
+    {
+        "date": "2025-04-06",
+        "temperature_min": 4.6,
+        "temperature_max": 13.5,
+        "wind_speed": 4.2,
+        "sunshine": 12.66
+    },
+    {
+        "date": "2025-04-07",
+        "temperature_min": 2.8,
+        "temperature_max": 15.0,
+        "wind_speed": 2.4,
+        "sunshine": 12.58
+    },
+    {
+        "date": "2025-04-08",
+        "temperature_min": 3.3,
+        "temperature_max": 16.2,
+        "wind_speed": 2.6,
+        "sunshine": 12.7
+    },
+    {
+        "date": "2025-04-09",
+        "temperature_min": 4.7,
+        "temperature_max": 14.1,
+        "wind_speed": 3.4,
+        "sunshine": 11.76
+    },
+    {
+        "date": "2025-04-10",
+        "temperature_min": 6.8,
+        "temperature_max": 15.2,
         "wind_speed": 3.5,
+        "sunshine": 11.65
+    },
+    {
+        "date": "2025-04-11",
+        "temperature_min": 5.8,
+        "temperature_max": 18.2,
+        "wind_speed": 2.6,
+        "sunshine": 10.94
+    },
+    {
+        "date": "2025-04-12",
+        "temperature_min": 5.7,
+        "temperature_max": 22.4,
+        "wind_speed": 3.3,
+        "sunshine": 13.0
+    },
+    {
+        "date": "2025-04-13",
+        "temperature_min": 10.6,
+        "temperature_max": 16.5,
+        "wind_speed": 4.1,
+        "sunshine": 1.19
+    },
+    {
+        "date": "2025-04-14",
+        "temperature_min": 8.7,
+        "temperature_max": 17.9,
+        "wind_speed": 2.8,
+        "sunshine": 10.49
+    },
+    {
+        "date": "2025-04-15",
+        "temperature_min": 11.0,
+        "temperature_max": 21.4,
+        "wind_speed": 3.7,
+        "sunshine": 8.02
+    },
+    {
+        "date": "2025-04-16",
+        "temperature_min": 9.5,
+        "temperature_max": 12.8,
+        "wind_speed": 2.8,
+        "sunshine": 0.0
+    },
+    {
+        "date": "2025-04-17",
+        "temperature_min": 8.4,
+        "temperature_max": 12.4,
+        "wind_speed": 1.8,
+        "sunshine": 1.51
+    },
+    {
+        "date": "2025-04-18",
+        "temperature_min": 7.9,
+        "temperature_max": 15.9,
+        "wind_speed": 1.9,
+        "sunshine": 5.92
+    },
+    {
+        "date": "2025-04-19",
+        "temperature_min": 4.7,
+        "temperature_max": 17.5,
+        "wind_speed": 2.6,
+        "sunshine": 13.0
+    },
+    {
+        "date": "2025-04-20",
+        "temperature_min": 4.9,
+        "temperature_max": 17.2,
+        "wind_speed": 2.0,
+        "sunshine": 6.0
+    },
+    {
+        "date": "2025-04-21",
+        "temperature_min": 9.3,
+        "temperature_max": 15.4,
+        "wind_speed": 1.5,
+        "sunshine": 2.63
+    },
+    {
+        "date": "2025-04-22",
+        "temperature_min": 8.1,
+        "temperature_max": 15.6,
+        "wind_speed": 2.1,
+        "sunshine": 4.41
+    },
+    {
+        "date": "2025-04-23",
+        "temperature_min": 8.8,
+        "temperature_max": 16.4,
+        "wind_speed": 1.9,
+        "sunshine": 3.0
+    },
+    {
+        "date": "2025-04-24",
+        "temperature_min": 9.2,
+        "temperature_max": 11.5,
+        "wind_speed": 3.2,
+        "sunshine": 0.0
+    },
+    {
+        "date": "2025-04-25",
+        "temperature_min": 7.7,
+        "temperature_max": 15.8,
+        "wind_speed": 2.7,
+        "sunshine": 11.05
+    },
+    {
+        "date": "2025-04-26",
+        "temperature_min": 6.5,
+        "temperature_max": 19.4,
+        "wind_speed": 2.5,
+        "sunshine": 13.25
+    },
+    {
+        "date": "2025-04-27",
+        "temperature_min": 8.1,
+        "temperature_max": 20.3,
+        "wind_speed": 2.4,
+        "sunshine": 13.39
+    },
+    {
+        "date": "2025-04-28",
+        "temperature_min": 7.2,
+        "temperature_max": 21.3,
+        "wind_speed": 1.9,
+        "sunshine": 13.4
+    },
+    {
+        "date": "2025-04-29",
+        "temperature_min": 9.1,
+        "temperature_max": 22.3,
+        "wind_speed": 2.3,
+        "sunshine": 13.42
+    },
+    {
+        "date": "2025-04-30",
+        "temperature_min": 11.5,
+        "temperature_max": 25.1,
+        "wind_speed": 1.9,
+        "sunshine": 13.57
+    },
+    {
+        "date": "2025-05-01",
+        "temperature_min": 13.3,
+        "temperature_max": 27.1,
+        "wind_speed": 1.9,
+        "sunshine": 13.0
+    },
+    {
+        "date": "2025-05-02",
+        "temperature_min": 15.3,
+        "temperature_max": 26.7,
+        "wind_speed": 2.8,
+        "sunshine": 13.72
+    },
+    {
+        "date": "2025-05-03",
+        "temperature_min": 10.0,
+        "temperature_max": 19.4,
+        "wind_speed": 3.3,
+        "sunshine": 13.96
+    },
+    {
+        "date": "2025-05-04",
+        "temperature_min": 8.4,
+        "temperature_max": 13.7,
+        "wind_speed": 4.2,
+        "sunshine": 11.54
+    },
+    {
+        "date": "2025-05-05",
+        "temperature_min": 7.2,
+        "temperature_max": 15.7,
+        "wind_speed": 3.8,
+        "sunshine": 11.0
+    },
+    {
+        "date": "2025-05-06",
+        "temperature_min": 7.5,
+        "temperature_max": 13.1,
+        "wind_speed": 3.7,
+        "sunshine": 5.44
+    },
+    {
+        "date": "2025-05-07",
+        "temperature_min": 5.9,
+        "temperature_max": 17.1,
+        "wind_speed": 3.0,
+        "sunshine": 11.94
+    },
+    {
+        "date": "2025-05-08",
+        "temperature_min": 8.3,
+        "temperature_max": 18.5,
+        "wind_speed": 2.9,
+        "sunshine": 13.09
+    },
+    {
+        "date": "2025-05-09",
+        "temperature_min": 7.5,
+        "temperature_max": 20.1,
+        "wind_speed": 3.1,
+        "sunshine": 14.88
+    },
+    {
+        "date": "2025-05-10",
+        "temperature_min": 8.9,
+        "temperature_max": 22.7,
+        "wind_speed": 3.1,
+        "sunshine": 14.83
+    },
+    {
+        "date": "2025-05-11",
+        "temperature_min": 11.2,
+        "temperature_max": 24.5,
+        "wind_speed": 3.6,
+        "sunshine": 14.98
+    },
+    {
+        "date": "2025-05-12",
+        "temperature_min": 14.0,
+        "temperature_max": 25.0,
+        "wind_speed": 3.8,
+        "sunshine": 14.91
+    },
+    {
+        "date": "2025-05-13",
+        "temperature_min": 12.4,
+        "temperature_max": 23.7,
+        "wind_speed": 3.8,
+        "sunshine": 15.0
+    },
+    {
+        "date": "2025-05-14",
+        "temperature_min": 11.1,
+        "temperature_max": 20.9,
+        "wind_speed": 3.4,
+        "sunshine": 14.91
+    },
+    {
+        "date": "2025-05-15",
+        "temperature_min": 10.2,
+        "temperature_max": 20.8,
+        "wind_speed": 4.0,
+        "sunshine": 14.74
+    },
+    {
+        "date": "2025-05-16",
+        "temperature_min": 7.8,
+        "temperature_max": 17.9,
+        "wind_speed": 3.7,
+        "sunshine": 14.92
+    },
+    {
+        "date": "2025-05-17",
+        "temperature_min": 7.9,
+        "temperature_max": 20.2,
+        "wind_speed": 3.4,
+        "sunshine": 15.0
+    },
+    {
+        "date": "2025-05-18",
+        "temperature_min": 11.5,
+        "temperature_max": 18.8,
+        "wind_speed": 2.8,
+        "sunshine": 12.19
+    },
+    {
+        "date": "2025-05-19",
+        "temperature_min": 8.1,
+        "temperature_max": 21.6,
+        "wind_speed": 2.5,
+        "sunshine": 15.0
+    },
+    {
+        "date": "2025-05-20",
+        "temperature_min": 11.2,
+        "temperature_max": 21.7,
+        "wind_speed": 3.0,
+        "sunshine": 14.3
+    },
+    {
+        "date": "2025-05-21",
+        "temperature_min": 10.5,
+        "temperature_max": 17.5,
+        "wind_speed": 3.3,
+        "sunshine": 12.38
+    },
+    {
+        "date": "2025-05-22",
+        "temperature_min": 9.1,
+        "temperature_max": 14.2,
+        "wind_speed": 4.3,
+        "sunshine": 10.22
+    },
+    {
+        "date": "2025-05-23",
+        "temperature_min": 8.0,
+        "temperature_max": 13.0,
+        "wind_speed": 3.7,
+        "sunshine": 10.21
+    },
+    {
+        "date": "2025-05-24",
+        "temperature_min": 9.0,
+        "temperature_max": 14.4,
+        "wind_speed": 3.7,
+        "sunshine": 1.14
+    },
+    {
+        "date": "2025-05-25",
+        "temperature_min": 13.5,
+        "temperature_max": 17.0,
+        "wind_speed": 4.9,
+        "sunshine": 2.45
+    },
+    {
+        "date": "2025-05-26",
+        "temperature_min": 12.2,
+        "temperature_max": 18.3,
+        "wind_speed": 4.3,
+        "sunshine": 12.22
+    },
+    {
+        "date": "2025-05-27",
+        "temperature_min": 12.1,
+        "temperature_max": 16.5,
+        "wind_speed": 5.3,
+        "sunshine": 0.57
+    },
+    {
+        "date": "2025-05-28",
+        "temperature_min": 11.8,
+        "temperature_max": 17.3,
+        "wind_speed": 4.3,
         "sunshine": 8.0
     },
     {
-        "date": "2026-06-12",
-        "temperature_min": 11.8,
-        "temperature_max": 16.8,
-        "wind_speed": 4.5,
-        "sunshine": 0.56
+        "date": "2025-05-29",
+        "temperature_min": 10.2,
+        "temperature_max": 16.9,
+        "wind_speed": 3.2,
+        "sunshine": 0.0
     },
     {
-        "date": "2026-06-13",
-        "temperature_min": 14.5,
-        "temperature_max": 17.2,
-        "wind_speed": 4.5,
-        "sunshine": 8.81
+        "date": "2025-05-30",
+        "temperature_min": 13.8,
+        "temperature_max": 20.8,
+        "wind_speed": 3.7,
+        "sunshine": 6.66
     },
     {
-        "date": "2026-06-14",
-        "temperature_min": 13.0,
-        "temperature_max": 17.9,
+        "date": "2025-05-31",
+        "temperature_min": 14.0,
+        "temperature_max": 26.7,
+        "wind_speed": 1.6,
+        "sunshine": 11.71
+    },
+    {
+        "date": "2025-06-01",
+        "temperature_min": 14.8,
+        "temperature_max": 20.8,
+        "wind_speed": 4.3,
+        "sunshine": 9.19
+    },
+    {
+        "date": "2025-06-02",
+        "temperature_min": 11.9,
+        "temperature_max": 18.6,
+        "wind_speed": 3.6,
+        "sunshine": 13.02
+    },
+    {
+        "date": "2025-06-03",
+        "temperature_min": 8.8,
+        "temperature_max": 23.5,
+        "wind_speed": 4.1,
+        "sunshine": 11.0
+    },
+    {
+        "date": "2025-06-04",
+        "temperature_min": 13.4,
+        "temperature_max": 18.4,
+        "wind_speed": 3.6,
+        "sunshine": 5.24
+    },
+    {
+        "date": "2025-06-05",
+        "temperature_min": 11.4,
+        "temperature_max": 16.3,
+        "wind_speed": 4.4,
+        "sunshine": 1.74
+    },
+    {
+        "date": "2025-06-06",
+        "temperature_min": 13.1,
+        "temperature_max": 18.9,
+        "wind_speed": 5.3,
+        "sunshine": 5.15
+    },
+    {
+        "date": "2025-06-07",
+        "temperature_min": 11.7,
+        "temperature_max": 15.5,
+        "wind_speed": 3.7,
+        "sunshine": 1.87
+    },
+    {
+        "date": "2025-06-08",
+        "temperature_min": 11.2,
+        "temperature_max": 14.4,
+        "wind_speed": 4.7,
+        "sunshine": 5.02
+    },
+    {
+        "date": "2025-06-09",
+        "temperature_min": 10.1,
+        "temperature_max": 18.3,
+        "wind_speed": 3.2,
+        "sunshine": 7.29
+    },
+    {
+        "date": "2025-06-10",
+        "temperature_min": 11.6,
+        "temperature_max": 16.2,
+        "wind_speed": 4.2,
+        "sunshine": 3.42
+    },
+    {
+        "date": "2025-06-11",
+        "temperature_min": 8.0,
+        "temperature_max": 21.9,
+        "wind_speed": 1.7,
+        "sunshine": 14.33
+    },
+    {
+        "date": "2025-06-12",
+        "temperature_min": 12.6,
+        "temperature_max": 26.8,
+        "wind_speed": 4.4,
+        "sunshine": 15.01
+    },
+    {
+        "date": "2025-06-13",
+        "temperature_min": 19.0,
+        "temperature_max": 31.1,
+        "wind_speed": 2.9,
+        "sunshine": 13.29
+    },
+    {
+        "date": "2025-06-14",
+        "temperature_min": 19.9,
+        "temperature_max": 27.1,
+        "wind_speed": 3.2,
+        "sunshine": 8.59
+    },
+    {
+        "date": "2025-06-15",
+        "temperature_min": 14.9,
+        "temperature_max": 22.4,
+        "wind_speed": 3.4,
+        "sunshine": 14.23
+    },
+    {
+        "date": "2025-06-16",
+        "temperature_min": 15.0,
+        "temperature_max": 23.6,
+        "wind_speed": 2.8,
+        "sunshine": 15.21
+    },
+    {
+        "date": "2025-06-17",
+        "temperature_min": 13.1,
+        "temperature_max": 26.2,
+        "wind_speed": 2.3,
+        "sunshine": 14.3
+    },
+    {
+        "date": "2025-06-18",
+        "temperature_min": 14.1,
+        "temperature_max": 24.9,
+        "wind_speed": 2.9,
+        "sunshine": 15.08
+    },
+    {
+        "date": "2025-06-19",
+        "temperature_min": 14.0,
+        "temperature_max": 25.2,
+        "wind_speed": 2.3,
+        "sunshine": 14.25
+    },
+    {
+        "date": "2025-06-20",
+        "temperature_min": 14.6,
+        "temperature_max": 25.9,
+        "wind_speed": 2.8,
+        "sunshine": 13.0
+    },
+    {
+        "date": "2025-06-21",
+        "temperature_min": 16.3,
+        "temperature_max": 30.5,
+        "wind_speed": 2.8,
+        "sunshine": 15.1
+    },
+    {
+        "date": "2025-06-22",
+        "temperature_min": 18.2,
+        "temperature_max": 28.5,
+        "wind_speed": 3.9,
+        "sunshine": 9.1
+    },
+    {
+        "date": "2025-06-23",
+        "temperature_min": 14.4,
+        "temperature_max": 19.9,
+        "wind_speed": 5.3,
+        "sunshine": 10.3
+    },
+    {
+        "date": "2025-06-24",
+        "temperature_min": 14.0,
+        "temperature_max": 20.8,
+        "wind_speed": 4.3,
+        "sunshine": 4.74
+    },
+    {
+        "date": "2025-06-25",
+        "temperature_min": 16.2,
+        "temperature_max": 25.9,
+        "wind_speed": 3.3,
+        "sunshine": 14.3
+    },
+    {
+        "date": "2025-06-26",
+        "temperature_min": 18.2,
+        "temperature_max": 23.6,
+        "wind_speed": 4.5,
+        "sunshine": 1.98
+    },
+    {
+        "date": "2025-06-27",
+        "temperature_min": 15.1,
+        "temperature_max": 22.7,
+        "wind_speed": 3.0,
+        "sunshine": 11.62
+    },
+    {
+        "date": "2025-06-28",
+        "temperature_min": 17.5,
+        "temperature_max": 26.6,
         "wind_speed": 4.1,
         "sunshine": 8.31
     },
     {
-        "date": "2026-06-15",
-        "temperature_min": 13.1,
-        "temperature_max": 19.7,
-        "wind_speed": 3.1,
-        "sunshine": 8.93
-    },
-    {
-        "date": "2026-06-16",
-        "temperature_min": 13.6,
-        "temperature_max": 23.7,
-        "wind_speed": 2.5,
-        "sunshine": 9.82
-    },
-    {
-        "date": "2026-06-17",
-        "temperature_min": 15.0,
-        "temperature_max": 24.0,
-        "wind_speed": 2.9,
-        "sunshine": 6.14
-    },
-    {
-        "date": "2026-06-18",
-        "temperature_min": 17.0,
-        "temperature_max": 29.1,
-        "wind_speed": 2.3,
-        "sunshine": 11.7
-    },
-    {
-        "date": "2026-06-19",
-        "temperature_min": 19.9,
-        "temperature_max": 33.7,
-        "wind_speed": 3.9,
-        "sunshine": 12.51
-    },
-    {
-        "date": "2026-06-20",
-        "temperature_min": 19.6,
-        "temperature_max": 29.7,
-        "wind_speed": 2.8,
-        "sunshine": 14.61
-    },
-    {
-        "date": "2026-06-21",
-        "temperature_min": 19.4,
-        "temperature_max": 29.0,
-        "wind_speed": 2.6,
-        "sunshine": 14.17
-    },
-    {
-        "date": "2026-06-22",
+        "date": "2025-06-29",
         "temperature_min": 17.8,
-        "temperature_max": 28.5,
-        "wind_speed": 3.3,
-        "sunshine": 11.97
+        "temperature_max": 27.7,
+        "wind_speed": 3.1,
+        "sunshine": 15.3
     },
     {
-        "date": "2026-06-23",
-        "temperature_min": 16.8,
-        "temperature_max": 30.5,
-        "wind_speed": 2.3,
+        "date": "2025-06-30",
+        "temperature_min": 16.2,
+        "temperature_max": 30.2,
+        "wind_speed": 2.8,
         "sunshine": 15.23
     },
     {
-        "date": "2026-06-24",
-        "temperature_min": 21.6,
-        "temperature_max": 34.7,
-        "wind_speed": 2.3,
-        "sunshine": 15.29
+        "date": "2025-07-01",
+        "temperature_min": 20.4,
+        "temperature_max": 36.2,
+        "wind_speed": 3.0,
+        "sunshine": 14.82
     },
     {
-        "date": "2026-06-25",
-        "temperature_min": 21.5,
-        "temperature_max": 34.7,
-        "wind_speed": 3.3,
-        "sunshine": 15.15
-    },
-    {
-        "date": "2026-06-26",
-        "temperature_min": 22.6,
-        "temperature_max": 38.4,
+        "date": "2025-07-02",
+        "temperature_min": 18.2,
+        "temperature_max": 33.9,
         "wind_speed": 3.6,
-        "sunshine": 15.0
+        "sunshine": 12.2
     },
     {
-        "date": "2026-06-27",
-        "temperature_min": 21.8,
-        "temperature_max": 31.3,
-        "wind_speed": 2.8,
-        "sunshine": 10.51
+        "date": "2025-07-03",
+        "temperature_min": 13.9,
+        "temperature_max": 23.1,
+        "wind_speed": 3.8,
+        "sunshine": 13.48
     },
     {
-        "date": "2026-06-28",
-        "temperature_min": 20.6,
-        "temperature_max": 28.6,
-        "wind_speed": 3.3,
-        "sunshine": 13.74
-    },
-    {
-        "date": "2026-06-29",
-        "temperature_min": 18.0,
-        "temperature_max": 26.2,
-        "wind_speed": 3.1,
-        "sunshine": 14.86
-    },
-    {
-        "date": "2026-06-30",
-        "temperature_min": 15.0,
-        "temperature_max": 21.9,
-        "wind_speed": 1.6,
-        "sunshine": 6.83
-    },
-    {
-        "date": "2026-07-01",
-        "temperature_min": 13.5,
-        "temperature_max": 26.0,
-        "wind_speed": 2.3,
+        "date": "2025-07-04",
+        "temperature_min": 14.0,
+        "temperature_max": 25.2,
+        "wind_speed": 2.6,
         "sunshine": 15.24
     },
     {
-        "date": "2026-07-02",
-        "temperature_min": 15.8,
-        "temperature_max": 22.0,
-        "wind_speed": 4.1,
-        "sunshine": 8.82
-    },
-    {
-        "date": "2026-07-03",
-        "temperature_min": 13.3,
-        "temperature_max": 22.5,
-        "wind_speed": 3.2,
-        "sunshine": 15.26
-    },
-    {
-        "date": "2026-07-04",
-        "temperature_min": 15.7,
-        "temperature_max": 24.1,
-        "wind_speed": 3.9,
-        "sunshine": 8.96
-    },
-    {
-        "date": "2026-07-05",
+        "date": "2025-07-05",
         "temperature_min": 16.7,
-        "temperature_max": 20.2,
-        "wind_speed": 3.5,
-        "sunshine": 4.33
-    },
-    {
-        "date": "2026-07-06",
-        "temperature_min": 16.3,
-        "temperature_max": 25.9,
-        "wind_speed": 3.3,
-        "sunshine": 10.17
-    },
-    {
-        "date": "2026-07-07",
-        "temperature_min": 18.8,
-        "temperature_max": 25.7,
-        "wind_speed": 4.1,
-        "sunshine": 14.05
-    },
-    {
-        "date": "2026-07-08",
-        "temperature_min": 16.8,
-        "temperature_max": 24.4,
-        "wind_speed": 2.7,
-        "sunshine": 9.19
-    },
-    {
-        "date": "2026-07-09",
-        "temperature_min": 15.8,
-        "temperature_max": 25.2,
-        "wind_speed": 2.3,
-        "sunshine": 12.3
-    },
-    {
-        "date": "2026-07-10",
-        "temperature_min": 16.1,
-        "temperature_max": 29.0,
-        "wind_speed": 3.2,
-        "sunshine": 14.92
-    },
-    {
-        "date": "2026-07-11",
-        "temperature_min": 16.7,
-        "temperature_max": 30.9,
-        "wind_speed": 2.9,
-        "sunshine": 14.13
-    },
-    {
-        "date": "2026-07-12",
-        "temperature_min": 17.4,
-        "temperature_max": 27.7,
-        "wind_speed": 3.8,
-        "sunshine": 15.01
-    },
-    {
-        "date": "2026-07-13",
-        "temperature_min": 18.0,
-        "temperature_max": 28.2,
-        "wind_speed": 3.3,
-        "sunshine": 13.0
-    },
-    {
-        "date": "2026-07-14",
-        "temperature_min": 19.4,
-        "temperature_max": 30.2,
-        "wind_speed": 4.0,
-        "sunshine": 14.88
-    },
-    {
-        "date": "2026-07-15",
-        "temperature_min": 19.5,
-        "temperature_max": 30.2,
-        "wind_speed": 3.8,
-        "sunshine": 13.82
-    },
-    {
-        "date": "2026-07-16",
-        "temperature_min": 17.9,
-        "temperature_max": 26.9,
-        "wind_speed": 3.0,
-        "sunshine": 9.91
-    },
-    {
-        "date": "2026-07-17",
-        "temperature_min": 16.2,
-        "temperature_max": 26.7,
-        "wind_speed": 3.4,
-        "sunshine": 14.55
-    },
-    {
-        "date": "2026-07-18",
-        "temperature_min": 16.5,
-        "temperature_max": 21.4,
-        "wind_speed": 3.4,
-        "sunshine": 2.01
-    },
-    {
-        "date": "2026-07-19",
-        "temperature_min": 14.3,
-        "temperature_max": 21.1,
-        "wind_speed": 3.9,
-        "sunshine": 10.52
-    },
-    {
-        "date": "2026-07-20",
-        "temperature_min": 15.7,
-        "temperature_max": 22.3,
-        "wind_speed": 3.1,
-        "sunshine": 12.62
-    },
-    {
-        "date": "2026-07-21",
-        "temperature_min": 14.0,
-        "temperature_max": 23.4,
-        "wind_speed": 2.5,
-        "sunshine": 9.51
-    },
-    {
-        "date": "2026-07-22",
-        "temperature_min": 15.8,
-        "temperature_max": 19.4,
-        "wind_speed": 3.2,
-        "sunshine": 1.17
-    },
-    {
-        "date": "2026-07-23",
-        "temperature_min": 16.0,
-        "temperature_max": 19.8,
-        "wind_speed": 2.6,
-        "sunshine": 1.38
-    },
-    {
-        "date": "2026-07-24",
-        "temperature_min": 15.5,
-        "temperature_max": 23.4,
-        "wind_speed": 1.4,
-        "sunshine": 7.43
-    },
-    {
-        "date": "2026-07-25",
-        "temperature_min": 15.4,
-        "temperature_max": 26.7,
-        "wind_speed": 2.7,
-        "sunshine": 12.18
-    },
-    {
-        "date": "2026-07-26",
-        "temperature_min": 17.4,
         "temperature_max": 21.3,
-        "wind_speed": 3.4,
-        "sunshine": 0.24
+        "wind_speed": 4.3,
+        "sunshine": 2.08
     },
     {
-        "date": "2026-07-27",
-        "temperature_min": 16.1,
-        "temperature_max": 21.7,
+        "date": "2025-07-06",
+        "temperature_min": 15.4,
+        "temperature_max": 18.6,
         "wind_speed": 3.6,
-        "sunshine": 9.19
+        "sunshine": 0.16
     },
     {
-        "date": "2026-07-28",
-        "temperature_min": 15.0,
-        "temperature_max": 28.5,
-        "wind_speed": 2.2,
-        "sunshine": 13.68
+        "date": "2025-07-07",
+        "temperature_min": 14.0,
+        "temperature_max": 18.9,
+        "wind_speed": 4.2,
+        "sunshine": 6.53
     },
     {
-        "date": "2026-07-29",
-        "temperature_min": 20.2,
-        "temperature_max": 34.0,
-        "wind_speed": 2.5,
-        "sunshine": 14.28
-    },
-    {
-        "date": "2026-07-30",
-        "temperature_min": 21.4,
-        "temperature_max": 28.4,
-        "wind_speed": 2.7,
-        "sunshine": 8.21
-    },
-    {
-        "date": "2026-07-31",
-        "temperature_min": 17.7,
-        "temperature_max": 24.4,
-        "wind_speed": 2.5,
-        "sunshine": 9.16
-    },
-    {
-        "date": "2026-08-01",
-        "temperature_min": 13.4,
-        "temperature_max": 24.9,
-        "wind_speed": 1.7,
-        "sunshine": 12.26
-    },
-    {
-        "date": "2026-08-02",
-        "temperature_min": 15.7,
-        "temperature_max": 28.7,
-        "wind_speed": 2.7,
-        "sunshine": 14.0
-    },
-    {
-        "date": "2026-08-03",
-        "temperature_min": 20.3,
-        "temperature_max": 34.4,
+        "date": "2025-07-08",
+        "temperature_min": 11.0,
+        "temperature_max": 17.8,
         "wind_speed": 3.4,
-        "sunshine": 12.06
+        "sunshine": 5.14
     },
     {
-        "date": "2026-08-04",
-        "temperature_min": 20.0,
-        "temperature_max": 34.4,
-        "wind_speed": 3.5,
-        "sunshine": 10.0
+        "date": "2025-07-09",
+        "temperature_min": 15.1,
+        "temperature_max": 22.9,
+        "wind_speed": 2.4,
+        "sunshine": 8.27
     },
     {
-        "date": "2026-08-05",
-        "temperature_min": 20.5,
-        "temperature_max": 25.8,
-        "wind_speed": 4.5,
-        "sunshine": 6.44
+        "date": "2025-07-10",
+        "temperature_min": 15.1,
+        "temperature_max": 25.2,
+        "wind_speed": 2.5,
+        "sunshine": 13.13
     },
     {
-        "date": "2026-08-06",
-        "temperature_min": 16.5,
-        "temperature_max": 22.3,
-        "wind_speed": 4.0,
-        "sunshine": 14.0
+        "date": "2025-07-11",
+        "temperature_min": 15.0,
+        "temperature_max": 25.3,
+        "wind_speed": 2.6,
+        "sunshine": 14.96
     },
     {
-        "date": "2026-08-07",
-        "temperature_min": 14.9,
-        "temperature_max": 23.7,
-        "wind_speed": 2.0,
+        "date": "2025-07-12",
+        "temperature_min": 15.4,
+        "temperature_max": 27.3,
+        "wind_speed": 3.4,
+        "sunshine": 11.09
+    },
+    {
+        "date": "2025-07-13",
+        "temperature_min": 17.6,
+        "temperature_max": 23.0,
+        "wind_speed": 1.8,
+        "sunshine": 2.47
+    },
+    {
+        "date": "2025-07-14",
+        "temperature_min": 16.3,
+        "temperature_max": 27.0,
+        "wind_speed": 2.7,
+        "sunshine": 9.47
+    },
+    {
+        "date": "2025-07-15",
+        "temperature_min": 16.2,
+        "temperature_max": 22.5,
+        "wind_speed": 4.3,
+        "sunshine": 11.85
+    },
+    {
+        "date": "2025-07-16",
+        "temperature_min": 15.0,
+        "temperature_max": 18.9,
+        "wind_speed": 4.2,
+        "sunshine": 4.19
+    },
+    {
+        "date": "2025-07-17",
+        "temperature_min": 15.0,
+        "temperature_max": 24.1,
+        "wind_speed": 2.6,
         "sunshine": 13.0
     },
     {
-        "date": "2026-08-08",
-        "temperature_min": 12.5,
-        "temperature_max": 26.2,
-        "wind_speed": 1.7,
-        "sunshine": 14.0
-    },
-    {
-        "date": "2026-08-09",
-        "temperature_min": 14.2,
-        "temperature_max": 29.2,
-        "wind_speed": 2.0,
-        "sunshine": 9.66
-    },
-    {
-        "date": "2026-08-10",
-        "temperature_min": 17.3,
-        "temperature_max": 24.3,
-        "wind_speed": 3.6,
-        "sunshine": 10.71
-    },
-    {
-        "date": "2026-08-11",
-        "temperature_min": 12.4,
-        "temperature_max": 25.5,
-        "wind_speed": 2.8,
-        "sunshine": 13.97
-    },
-    {
-        "date": "2026-08-12",
-        "temperature_min": 14.5,
-        "temperature_max": 30.3,
-        "wind_speed": 3.1,
-        "sunshine": 13.87
-    },
-    {
-        "date": "2026-08-13",
-        "temperature_min": 17.3,
-        "temperature_max": 34.0,
-        "wind_speed": 2.5,
-        "sunshine": 13.85
-    },
-    {
-        "date": "2026-08-14",
-        "temperature_min": 18.6,
-        "temperature_max": 36.1,
-        "wind_speed": 2.2,
-        "sunshine": 13.73
-    },
-    {
-        "date": "2026-08-15",
-        "temperature_min": 19.4,
-        "temperature_max": 28.5,
-        "wind_speed": 3.4,
-        "sunshine": 6.69
-    },
-    {
-        "date": "2026-08-16",
-        "temperature_min": 16.7,
-        "temperature_max": 23.0,
-        "wind_speed": 2.3,
-        "sunshine": 6.12
-    },
-    {
-        "date": "2026-08-17",
-        "temperature_min": 15.5,
-        "temperature_max": 20.6,
-        "wind_speed": 2.3,
-        "sunshine": 5.95
-    },
-    {
-        "date": "2026-08-18",
-        "temperature_min": 14.9,
-        "temperature_max": 19.4,
-        "wind_speed": 2.8,
-        "sunshine": 0.0
-    },
-    {
-        "date": "2026-08-19",
-        "temperature_min": 16.1,
-        "temperature_max": 19.2,
-        "wind_speed": 2.0,
-        "sunshine": 2.45
-    },
-    {
-        "date": "2026-08-20",
-        "temperature_min": 15.9,
-        "temperature_max": 20.3,
-        "wind_speed": 4.3,
-        "sunshine": 7.39
-    },
-    {
-        "date": "2026-08-21",
+        "date": "2025-07-18",
         "temperature_min": 14.1,
-        "temperature_max": 19.0,
-        "wind_speed": 2.7,
-        "sunshine": 3.26
-    },
-    {
-        "date": "2026-08-22",
-        "temperature_min": 12.6,
-        "temperature_max": 19.0,
-        "wind_speed": 2.6,
-        "sunshine": 7.94
-    },
-    {
-        "date": "2026-08-23",
-        "temperature_min": 13.7,
-        "temperature_max": 19.8,
-        "wind_speed": 2.2,
-        "sunshine": 7.0
-    },
-    {
-        "date": "2026-08-24",
-        "temperature_min": 12.3,
-        "temperature_max": 22.3,
-        "wind_speed": 2.5,
-        "sunshine": 11.04
-    },
-    {
-        "date": "2026-08-25",
-        "temperature_min": 12.3,
-        "temperature_max": 25.2,
-        "wind_speed": 4.2,
-        "sunshine": 11.98
-    },
-    {
-        "date": "2026-08-26",
-        "temperature_min": 13.8,
-        "temperature_max": 25.5,
-        "wind_speed": 2.7,
-        "sunshine": 11.95
-    },
-    {
-        "date": "2026-08-27",
-        "temperature_min": 16.5,
-        "temperature_max": 29.8,
-        "wind_speed": 3.2,
-        "sunshine": 10.85
-    },
-    {
-        "date": "2026-08-28",
-        "temperature_min": 15.8,
-        "temperature_max": 20.8,
-        "wind_speed": 4.2,
-        "sunshine": 8.35
-    },
-    {
-        "date": "2026-08-29",
-        "temperature_min": 15.9,
-        "temperature_max": 21.8,
-        "wind_speed": 5.4,
-        "sunshine": 2.99
-    },
-    {
-        "date": "2026-08-30",
-        "temperature_min": 16.9,
-        "temperature_max": 20.4,
-        "wind_speed": 5.2,
-        "sunshine": 0.28
-    },
-    {
-        "date": "2026-08-31",
-        "temperature_min": 16.3,
-        "temperature_max": 18.7,
-        "wind_speed": 5.0,
-        "sunshine": 4.3
-    },
-    {
-        "date": "2026-09-01",
-        "temperature_min": 15.4,
-        "temperature_max": 20.8,
-        "wind_speed": 3.0,
-        "sunshine": 11.37
-    },
-    {
-        "date": "2026-09-02",
-        "temperature_min": 13.6,
-        "temperature_max": 20.8,
-        "wind_speed": 3.2,
-        "sunshine": 5.6
-    },
-    {
-        "date": "2026-09-03",
-        "temperature_min": 16.6,
-        "temperature_max": 21.5,
-        "wind_speed": 4.8,
-        "sunshine": 3.14
-    },
-    {
-        "date": "2026-09-04",
-        "temperature_min": 16.7,
-        "temperature_max": 20.5,
-        "wind_speed": 5.8,
-        "sunshine": 0.0
-    },
-    {
-        "date": "2026-09-05",
-        "temperature_min": 13.9,
-        "temperature_max": 19.2,
-        "wind_speed": 4.1,
-        "sunshine": 9.42
-    },
-    {
-        "date": "2026-09-06",
-        "temperature_min": 10.8,
-        "temperature_max": 23.0,
-        "wind_speed": 2.3,
-        "sunshine": 11.23
-    },
-    {
-        "date": "2026-09-07",
-        "temperature_min": 16.4,
-        "temperature_max": 27.3,
-        "wind_speed": 3.7,
-        "sunshine": 9.84
-    },
-    {
-        "date": "2026-09-08",
-        "temperature_min": 14.4,
-        "temperature_max": 20.2,
-        "wind_speed": 4.0,
-        "sunshine": 0.0
-    },
-    {
-        "date": "2026-09-09",
-        "temperature_min": 13.0,
-        "temperature_max": 17.8,
-        "wind_speed": 3.9,
-        "sunshine": 3.31
-    },
-    {
-        "date": "2026-09-10",
-        "temperature_min": 10.2,
-        "temperature_max": 18.9,
-        "wind_speed": 2.0,
-        "sunshine": 6.13
-    },
-    {
-        "date": "2026-09-11",
-        "temperature_min": 13.1,
-        "temperature_max": 19.9,
-        "wind_speed": 2.7,
-        "sunshine": 4.66
-    },
-    {
-        "date": "2026-09-12",
-        "temperature_min": 10.5,
-        "temperature_max": 21.2,
-        "wind_speed": 2.7,
-        "sunshine": 4.63
-    },
-    {
-        "date": "2026-09-13",
-        "temperature_min": 14.8,
-        "temperature_max": 20.0,
-        "wind_speed": 2.8,
-        "sunshine": 2.0
-    },
-    {
-        "date": "2026-09-14",
-        "temperature_min": 12.7,
-        "temperature_max": 22.1,
-        "wind_speed": 2.0,
-        "sunshine": 5.41
-    },
-    {
-        "date": "2026-09-15",
-        "temperature_min": 16.6,
-        "temperature_max": 25.7,
-        "wind_speed": 3.2,
-        "sunshine": 6.21
-    },
-    {
-        "date": "2026-09-16",
-        "temperature_min": 13.5,
-        "temperature_max": 18.4,
-        "wind_speed": 2.3,
-        "sunshine": 5.64
-    },
-    {
-        "date": "2026-09-17",
-        "temperature_min": 13.4,
-        "temperature_max": 17.1,
-        "wind_speed": 4.5,
-        "sunshine": 0.26
-    },
-    {
-        "date": "2026-09-18",
-        "temperature_min": 12.1,
-        "temperature_max": 18.2,
-        "wind_speed": 3.7,
-        "sunshine": 8.44
-    },
-    {
-        "date": "2026-09-19",
-        "temperature_min": 15.0,
-        "temperature_max": 18.9,
-        "wind_speed": 5.5,
-        "sunshine": 0.07
-    },
-    {
-        "date": "2026-09-20",
-        "temperature_min": 12.9,
-        "temperature_max": 18.4,
-        "wind_speed": 4.5,
-        "sunshine": 8.39
-    },
-    {
-        "date": "2026-09-21",
-        "temperature_min": 10.3,
-        "temperature_max": 20.1,
-        "wind_speed": 2.3,
-        "sunshine": 10.56
-    },
-    {
-        "date": "2026-09-22",
-        "temperature_min": 12.7,
-        "temperature_max": 19.9,
+        "temperature_max": 25.6,
         "wind_speed": 1.4,
-        "sunshine": 0.73
+        "sunshine": 13.62
     },
     {
-        "date": "2026-09-23",
-        "temperature_min": 12.6,
-        "temperature_max": 21.1,
-        "wind_speed": 2.5,
-        "sunshine": 7.0
-    },
-    {
-        "date": "2026-09-24",
-        "temperature_min": 13.2,
-        "temperature_max": 18.8,
-        "wind_speed": 2.3,
-        "sunshine": 11.0
-    },
-    {
-        "date": "2026-09-25",
-        "temperature_min": 8.9,
-        "temperature_max": 22.1,
-        "wind_speed": 2.2,
-        "sunshine": 11.0
-    },
-    {
-        "date": "2026-09-26",
-        "temperature_min": 12.5,
-        "temperature_max": 19.2,
-        "wind_speed": 2.7,
-        "sunshine": 5.2
-    },
-    {
-        "date": "2026-09-27",
-        "temperature_min": 11.5,
-        "temperature_max": 22.8,
-        "wind_speed": 2.2,
-        "sunshine": 10.13
-    },
-    {
-        "date": "2026-09-28",
-        "temperature_min": 15.7,
-        "temperature_max": 21.6,
-        "wind_speed": 2.0,
-        "sunshine": 1.96
-    },
-    {
-        "date": "2026-09-29",
-        "temperature_min": 15.8,
-        "temperature_max": 26.9,
+        "date": "2025-07-19",
+        "temperature_min": 17.0,
+        "temperature_max": 29.6,
         "wind_speed": 3.1,
-        "sunshine": 10.0
+        "sunshine": 10.55
     },
     {
-        "date": "2026-09-30",
-        "temperature_min": 17.4,
-        "temperature_max": 26.1,
+        "date": "2025-07-20",
+        "temperature_min": 17.2,
+        "temperature_max": 25.9,
+        "wind_speed": 2.4,
+        "sunshine": 2.24
+    },
+    {
+        "date": "2025-07-21",
+        "temperature_min": 14.4,
+        "temperature_max": 21.3,
         "wind_speed": 3.2,
-        "sunshine": 5.53
+        "sunshine": 10.61
     },
     {
-        "date": "2026-10-01",
-        "temperature_min": 14.5,
-        "temperature_max": 20.6,
-        "wind_speed": 2.5,
-        "sunshine": 7.07
-    },
-    {
-        "date": "2026-10-02",
-        "temperature_min": 11.2,
-        "temperature_max": 20.9,
-        "wind_speed": 1.7,
-        "sunshine": 9.68
-    },
-    {
-        "date": "2026-10-03",
-        "temperature_min": 10.6,
-        "temperature_max": 20.2,
-        "wind_speed": 1.4,
-        "sunshine": 10.34
-    },
-    {
-        "date": "2026-10-04",
-        "temperature_min": 11.5,
-        "temperature_max": 20.3,
-        "wind_speed": 1.1,
-        "sunshine": 8.61
-    },
-    {
-        "date": "2026-10-05",
-        "temperature_min": 10.2,
-        "temperature_max": 21.4,
-        "wind_speed": 2.2,
-        "sunshine": 11.0
-    },
-    {
-        "date": "2026-10-06",
-        "temperature_min": 14.0,
-        "temperature_max": 20.4,
-        "wind_speed": 1.5,
-        "sunshine": 2.91
-    },
-    {
-        "date": "2026-10-07",
-        "temperature_min": 11.8,
-        "temperature_max": 21.8,
-        "wind_speed": 2.3,
-        "sunshine": 7.57
-    },
-    {
-        "date": "2026-10-08",
-        "temperature_min": 11.8,
-        "temperature_max": 15.7,
-        "wind_speed": 4.6,
-        "sunshine": 4.87
-    },
-    {
-        "date": "2026-10-09",
-        "temperature_min": 8.8,
-        "temperature_max": 15.7,
-        "wind_speed": 5.4,
-        "sunshine": 0.0
-    },
-    {
-        "date": "2026-10-10",
-        "temperature_min": 9.8,
-        "temperature_max": 14.0,
-        "wind_speed": 4.4,
-        "sunshine": 9.35
-    },
-    {
-        "date": "2026-10-11",
-        "temperature_min": 9.2,
-        "temperature_max": 14.0,
+        "date": "2025-07-22",
+        "temperature_min": 16.2,
+        "temperature_max": 21.7,
         "wind_speed": 4.1,
-        "sunshine": 5.32
+        "sunshine": 8.91
     },
     {
-        "date": "2026-10-12",
-        "temperature_min": 5.7,
-        "temperature_max": 15.2,
-        "wind_speed": 2.7,
-        "sunshine": 7.23
-    },
-    {
-        "date": "2026-10-13",
-        "temperature_min": 11.3,
-        "temperature_max": 18.2,
-        "wind_speed": 3.9,
-        "sunshine": 0.37
-    },
-    {
-        "date": "2026-10-14",
-        "temperature_min": 8.7,
-        "temperature_max": 17.4,
-        "wind_speed": 2.3,
-        "sunshine": 9.29
-    },
-    {
-        "date": "2026-10-15",
-        "temperature_min": 10.6,
-        "temperature_max": 19.6,
-        "wind_speed": 3.4,
-        "sunshine": 8.06
-    },
-    {
-        "date": "2026-10-16",
-        "temperature_min": 12.7,
-        "temperature_max": 18.6,
-        "wind_speed": 2.9,
-        "sunshine": 0.51
-    },
-    {
-        "date": "2026-10-17",
-        "temperature_min": 8.4,
-        "temperature_max": 14.7,
-        "wind_speed": 3.7,
-        "sunshine": 7.18
-    },
-    {
-        "date": "2026-10-18",
-        "temperature_min": 8.3,
-        "temperature_max": 11.4,
+        "date": "2025-07-23",
+        "temperature_min": 17.5,
+        "temperature_max": 22.3,
         "wind_speed": 3.0,
-        "sunshine": 0.05
+        "sunshine": 5.62
     },
     {
-        "date": "2026-10-19",
-        "temperature_min": 9.7,
-        "temperature_max": 15.9,
-        "wind_speed": 4.0,
-        "sunshine": 7.69
-    },
-    {
-        "date": "2026-10-20",
-        "temperature_min": 5.2,
-        "temperature_max": 13.3,
-        "wind_speed": 4.4,
-        "sunshine": 8.0
-    },
-    {
-        "date": "2026-10-21",
-        "temperature_min": 8.3,
-        "temperature_max": 13.2,
-        "wind_speed": 4.8,
-        "sunshine": 5.0
-    },
-    {
-        "date": "2026-10-22",
-        "temperature_min": 6.9,
-        "temperature_max": 12.7,
-        "wind_speed": 5.5,
-        "sunshine": 0.34
-    },
-    {
-        "date": "2026-10-23",
-        "temperature_min": 7.2,
-        "temperature_max": 12.5,
-        "wind_speed": 6.0,
-        "sunshine": 1.0
-    },
-    {
-        "date": "2026-10-24",
-        "temperature_min": 8.9,
-        "temperature_max": 12.2,
-        "wind_speed": 7.2,
-        "sunshine": 5.01
-    },
-    {
-        "date": "2026-10-25",
-        "temperature_min": 9.0,
-        "temperature_max": 12.2,
-        "wind_speed": 8.6,
-        "sunshine": 0.18
-    },
-    {
-        "date": "2026-10-26",
-        "temperature_min": 7.7,
-        "temperature_max": 12.0,
-        "wind_speed": 5.1,
-        "sunshine": 3.33
-    },
-    {
-        "date": "2026-10-27",
-        "temperature_min": 10.6,
-        "temperature_max": 15.8,
-        "wind_speed": 5.0,
-        "sunshine": 3.39
-    },
-    {
-        "date": "2026-10-28",
-        "temperature_min": 7.3,
-        "temperature_max": 14.3,
-        "wind_speed": 2.9,
-        "sunshine": 8.0
-    },
-    {
-        "date": "2026-10-29",
-        "temperature_min": 9.2,
-        "temperature_max": 15.7,
-        "wind_speed": 1.6,
-        "sunshine": 8.54
-    },
-    {
-        "date": "2026-10-30",
-        "temperature_min": 7.5,
-        "temperature_max": 13.6,
-        "wind_speed": 2.0,
-        "sunshine": 3.26
-    },
-    {
-        "date": "2026-10-31",
-        "temperature_min": 5.1,
-        "temperature_max": 11.8,
-        "wind_speed": 2.3,
-        "sunshine": 4.47
-    },
-    {
-        "date": "2026-11-01",
-        "temperature_min": 5.4,
-        "temperature_max": 11.3,
-        "wind_speed": 1.3,
-        "sunshine": 0.0
-    },
-    {
-        "date": "2026-11-02",
-        "temperature_min": 9.3,
-        "temperature_max": 13.2,
-        "wind_speed": 3.3,
-        "sunshine": 3.0
-    },
-    {
-        "date": "2026-11-03",
-        "temperature_min": 6.0,
-        "temperature_max": 10.7,
-        "wind_speed": 3.5,
-        "sunshine": 4.37
-    },
-    {
-        "date": "2026-11-04",
-        "temperature_min": 3.4,
-        "temperature_max": 10.0,
-        "wind_speed": 4.5,
+        "date": "2025-07-24",
+        "temperature_min": 15.9,
+        "temperature_max": 22.9,
+        "wind_speed": 2.2,
         "sunshine": 6.93
     },
     {
-        "date": "2026-11-05",
-        "temperature_min": 2.5,
-        "temperature_max": 10.1,
-        "wind_speed": 3.6,
-        "sunshine": 8.96
+        "date": "2025-07-25",
+        "temperature_min": 18.5,
+        "temperature_max": 23.0,
+        "wind_speed": 2.4,
+        "sunshine": 5.76
     },
     {
-        "date": "2026-11-06",
-        "temperature_min": 1.3,
-        "temperature_max": 9.8,
+        "date": "2025-07-26",
+        "temperature_min": 15.0,
+        "temperature_max": 25.7,
         "wind_speed": 2.3,
-        "sunshine": 8.36
+        "sunshine": 5.78
     },
     {
-        "date": "2026-11-07",
-        "temperature_min": -0.1,
-        "temperature_max": 7.0,
-        "wind_speed": 1.8,
-        "sunshine": 6.82
+        "date": "2025-07-27",
+        "temperature_min": 16.3,
+        "temperature_max": 22.0,
+        "wind_speed": 3.3,
+        "sunshine": 6.96
     },
     {
-        "date": "2026-11-08",
-        "temperature_min": 4.8,
-        "temperature_max": 9.4,
-        "wind_speed": 2.3,
-        "sunshine": 4.8
+        "date": "2025-07-28",
+        "temperature_min": 14.8,
+        "temperature_max": 20.0,
+        "wind_speed": 3.3,
+        "sunshine": 9.8
     },
     {
-        "date": "2026-11-09",
-        "temperature_min": 2.5,
-        "temperature_max": 9.9,
-        "wind_speed": 1.8,
-        "sunshine": 7.62
-    },
-    {
-        "date": "2026-11-10",
-        "temperature_min": 1.2,
-        "temperature_max": 9.0,
+        "date": "2025-07-29",
+        "temperature_min": 14.2,
+        "temperature_max": 22.5,
         "wind_speed": 2.5,
-        "sunshine": 8.23
+        "sunshine": 10.76
     },
     {
-        "date": "2026-11-11",
-        "temperature_min": 3.3,
-        "temperature_max": 6.5,
-        "wind_speed": 2.2,
-        "sunshine": 1.58
+        "date": "2025-07-30",
+        "temperature_min": 14.6,
+        "temperature_max": 21.6,
+        "wind_speed": 3.5,
+        "sunshine": 12.1
     },
     {
-        "date": "2026-11-12",
-        "temperature_min": 0.2,
-        "temperature_max": 9.5,
-        "wind_speed": 2.2,
-        "sunshine": 5.51
+        "date": "2025-07-31",
+        "temperature_min": 17.0,
+        "temperature_max": 22.4,
+        "wind_speed": 3.4,
+        "sunshine": 5.02
     },
     {
-        "date": "2026-11-13",
-        "temperature_min": 2.5,
-        "temperature_max": 9.8,
-        "wind_speed": 2.6,
-        "sunshine": 5.17
+        "date": "2025-08-01",
+        "temperature_min": 14.6,
+        "temperature_max": 19.5,
+        "wind_speed": 3.3,
+        "sunshine": 6.78
     },
     {
-        "date": "2026-11-14",
-        "temperature_min": 1.9,
-        "temperature_max": 8.3,
+        "date": "2025-08-02",
+        "temperature_min": 14.9,
+        "temperature_max": 20.5,
         "wind_speed": 2.5,
-        "sunshine": 7.81
+        "sunshine": 7.29
     },
     {
-        "date": "2026-11-15",
-        "temperature_min": 0.1,
-        "temperature_max": 8.9,
-        "wind_speed": 4.1,
-        "sunshine": 0.12
+        "date": "2025-08-03",
+        "temperature_min": 15.1,
+        "temperature_max": 22.3,
+        "wind_speed": 3.3,
+        "sunshine": 11.58
     },
     {
-        "date": "2026-11-16",
-        "temperature_min": 2.7,
-        "temperature_max": 10.1,
-        "wind_speed": 4.7,
-        "sunshine": 3.0
+        "date": "2025-08-04",
+        "temperature_min": 16.7,
+        "temperature_max": 22.0,
+        "wind_speed": 3.8,
+        "sunshine": 3.33
     },
     {
-        "date": "2026-11-17",
-        "temperature_min": 1.6,
-        "temperature_max": 12.9,
+        "date": "2025-08-05",
+        "temperature_min": 13.9,
+        "temperature_max": 19.7,
         "wind_speed": 4.8,
-        "sunshine": 1.56
+        "sunshine": 12.02
     },
     {
-        "date": "2026-11-18",
-        "temperature_min": 8.3,
-        "temperature_max": 10.7,
-        "wind_speed": 4.7,
-        "sunshine": 0.19
+        "date": "2025-08-06",
+        "temperature_min": null,
+        "temperature_max": null,
+        "wind_speed": null,
+        "sunshine": null
     },
     {
-        "date": "2026-11-19",
-        "temperature_min": 5.3,
-        "temperature_max": 10.7,
-        "wind_speed": 4.1,
-        "sunshine": 1.0
+        "date": "2025-08-07",
+        "temperature_min": 12.7,
+        "temperature_max": 25.0,
+        "wind_speed": 3.1,
+        "sunshine": 10.19
     },
     {
-        "date": "2026-11-20",
-        "temperature_min": 2.7,
-        "temperature_max": 7.7,
-        "wind_speed": 2.3,
-        "sunshine": 5.04
-    },
-    {
-        "date": "2026-11-21",
-        "temperature_min": 2.9,
-        "temperature_max": 9.0,
-        "wind_speed": 2.3,
-        "sunshine": 4.91
-    },
-    {
-        "date": "2026-11-22",
-        "temperature_min": 0.0,
-        "temperature_max": 7.7,
-        "wind_speed": 1.8,
-        "sunshine": 6.84
-    },
-    {
-        "date": "2026-11-23",
-        "temperature_min": -1.2,
-        "temperature_max": 5.3,
+        "date": "2025-08-08",
+        "temperature_min": 17.2,
+        "temperature_max": 24.4,
         "wind_speed": 1.9,
-        "sunshine": 6.85
+        "sunshine": 8.87
     },
     {
-        "date": "2026-11-24",
-        "temperature_min": -4.7,
-        "temperature_max": 3.5,
+        "date": "2025-08-09",
+        "temperature_min": 12.8,
+        "temperature_max": 25.0,
+        "wind_speed": 2.7,
+        "sunshine": 14.0
+    },
+    {
+        "date": "2025-08-10",
+        "temperature_min": null,
+        "temperature_max": null,
+        "wind_speed": null,
+        "sunshine": null
+    },
+    {
+        "date": "2025-08-11",
+        "temperature_min": 14.3,
+        "temperature_max": 28.2,
+        "wind_speed": 2.4,
+        "sunshine": 13.82
+    },
+    {
+        "date": "2025-08-12",
+        "temperature_min": 17.2,
+        "temperature_max": 31.4,
+        "wind_speed": 2.8,
+        "sunshine": 11.73
+    },
+    {
+        "date": "2025-08-13",
+        "temperature_min": 19.0,
+        "temperature_max": 33.7,
+        "wind_speed": 1.9,
+        "sunshine": 11.88
+    },
+    {
+        "date": "2025-08-14",
+        "temperature_min": 20.9,
+        "temperature_max": 31.1,
+        "wind_speed": 2.3,
+        "sunshine": 11.12
+    },
+    {
+        "date": "2025-08-15",
+        "temperature_min": 17.1,
+        "temperature_max": 28.6,
+        "wind_speed": 2.5,
+        "sunshine": 13.53
+    },
+    {
+        "date": "2025-08-16",
+        "temperature_min": 16.8,
+        "temperature_max": 23.0,
+        "wind_speed": 3.6,
+        "sunshine": 8.4
+    },
+    {
+        "date": "2025-08-17",
+        "temperature_min": 13.2,
+        "temperature_max": 19.2,
+        "wind_speed": 1.8,
+        "sunshine": 0.15
+    },
+    {
+        "date": "2025-08-18",
+        "temperature_min": 12.9,
+        "temperature_max": 25.5,
+        "wind_speed": 2.3,
+        "sunshine": 12.02
+    },
+    {
+        "date": "2025-08-19",
+        "temperature_min": 14.8,
+        "temperature_max": 27.2,
+        "wind_speed": 3.6,
+        "sunshine": 13.04
+    },
+    {
+        "date": "2025-08-20",
+        "temperature_min": 14.5,
+        "temperature_max": 24.1,
+        "wind_speed": 3.1,
+        "sunshine": 8.41
+    },
+    {
+        "date": "2025-08-21",
+        "temperature_min": 14.7,
+        "temperature_max": 21.6,
+        "wind_speed": 3.9,
+        "sunshine": 9.23
+    },
+    {
+        "date": "2025-08-22",
+        "temperature_min": 13.9,
+        "temperature_max": 18.2,
+        "wind_speed": 2.3,
+        "sunshine": 2.24
+    },
+    {
+        "date": "2025-08-23",
+        "temperature_min": 14.2,
+        "temperature_max": 19.2,
+        "wind_speed": 2.7,
+        "sunshine": 8.73
+    },
+    {
+        "date": "2025-08-24",
+        "temperature_min": 10.5,
+        "temperature_max": 20.0,
+        "wind_speed": 1.7,
+        "sunshine": 8.48
+    },
+    {
+        "date": "2025-08-25",
+        "temperature_min": 10.8,
+        "temperature_max": 22.9,
+        "wind_speed": 1.7,
+        "sunshine": 13.0
+    },
+    {
+        "date": "2025-08-26",
+        "temperature_min": 12.3,
+        "temperature_max": 25.4,
         "wind_speed": 3.0,
+        "sunshine": 9.29
+    },
+    {
+        "date": "2025-08-27",
+        "temperature_min": 16.4,
+        "temperature_max": 25.3,
+        "wind_speed": 2.5,
+        "sunshine": 6.17
+    },
+    {
+        "date": "2025-08-28",
+        "temperature_min": 15.4,
+        "temperature_max": 22.8,
+        "wind_speed": 2.6,
+        "sunshine": 4.59
+    },
+    {
+        "date": "2025-08-29",
+        "temperature_min": 11.6,
+        "temperature_max": 20.9,
+        "wind_speed": 3.8,
+        "sunshine": 7.0
+    },
+    {
+        "date": "2025-08-30",
+        "temperature_min": 14.3,
+        "temperature_max": 22.5,
+        "wind_speed": 3.8,
+        "sunshine": 7.73
+    },
+    {
+        "date": "2025-08-31",
+        "temperature_min": 16.2,
+        "temperature_max": 21.6,
+        "wind_speed": 3.5,
+        "sunshine": 2.72
+    },
+    {
+        "date": "2025-09-01",
+        "temperature_min": 16.1,
+        "temperature_max": 22.5,
+        "wind_speed": 3.5,
+        "sunshine": 8.53
+    },
+    {
+        "date": "2025-09-02",
+        "temperature_min": 13.2,
+        "temperature_max": 22.2,
+        "wind_speed": 3.6,
+        "sunshine": 7.47
+    },
+    {
+        "date": "2025-09-03",
+        "temperature_min": 15.9,
+        "temperature_max": 23.5,
+        "wind_speed": 6.1,
+        "sunshine": 2.0
+    },
+    {
+        "date": "2025-09-04",
+        "temperature_min": 14.8,
+        "temperature_max": 21.7,
+        "wind_speed": 4.7,
+        "sunshine": 10.02
+    },
+    {
+        "date": "2025-09-05",
+        "temperature_min": 13.8,
+        "temperature_max": 20.6,
+        "wind_speed": 3.1,
+        "sunshine": 11.57
+    },
+    {
+        "date": "2025-09-06",
+        "temperature_min": 9.8,
+        "temperature_max": 23.2,
+        "wind_speed": 2.3,
+        "sunshine": 10.57
+    },
+    {
+        "date": "2025-09-07",
+        "temperature_min": 15.1,
+        "temperature_max": 26.8,
+        "wind_speed": 4.8,
+        "sunshine": 12.11
+    },
+    {
+        "date": "2025-09-08",
+        "temperature_min": 16.2,
+        "temperature_max": 22.9,
+        "wind_speed": 2.9,
+        "sunshine": 11.15
+    },
+    {
+        "date": "2025-09-09",
+        "temperature_min": 11.3,
+        "temperature_max": 17.4,
+        "wind_speed": 1.5,
+        "sunshine": 1.11
+    },
+    {
+        "date": "2025-09-10",
+        "temperature_min": 9.1,
+        "temperature_max": 20.7,
+        "wind_speed": 2.8,
+        "sunshine": 8.64
+    },
+    {
+        "date": "2025-09-11",
+        "temperature_min": 13.5,
+        "temperature_max": 18.1,
+        "wind_speed": 4.7,
         "sunshine": 6.4
     },
     {
-        "date": "2026-11-25",
-        "temperature_min": -1.9,
-        "temperature_max": 2.4,
-        "wind_speed": 5.2,
-        "sunshine": 7.0
+        "date": "2025-09-12",
+        "temperature_min": 11.6,
+        "temperature_max": 17.6,
+        "wind_speed": 5.4,
+        "sunshine": 7.65
     },
     {
-        "date": "2026-11-26",
-        "temperature_min": -2.8,
-        "temperature_max": 1.1,
+        "date": "2025-09-13",
+        "temperature_min": 11.4,
+        "temperature_max": 17.6,
+        "wind_speed": 4.7,
+        "sunshine": 4.39
+    },
+    {
+        "date": "2025-09-14",
+        "temperature_min": 10.2,
+        "temperature_max": 18.7,
         "wind_speed": 3.6,
-        "sunshine": 6.66
+        "sunshine": 6.26
     },
     {
-        "date": "2026-11-27",
-        "temperature_min": -4.7,
-        "temperature_max": 0.9,
-        "wind_speed": 2.9,
-        "sunshine": 7.0
+        "date": "2025-09-15",
+        "temperature_min": 13.7,
+        "temperature_max": 17.9,
+        "wind_speed": 8.1,
+        "sunshine": 5.05
     },
     {
-        "date": "2026-11-28",
-        "temperature_min": -3.4,
-        "temperature_max": 1.3,
-        "wind_speed": 4.5,
-        "sunshine": 7.0
+        "date": "2025-09-16",
+        "temperature_min": 13.1,
+        "temperature_max": 16.3,
+        "wind_speed": 6.2,
+        "sunshine": 0.97
     },
     {
-        "date": "2026-11-29",
-        "temperature_min": 0.8,
-        "temperature_max": 3.1,
-        "wind_speed": 3.7,
+        "date": "2025-09-17",
+        "temperature_min": 12.3,
+        "temperature_max": 15.7,
+        "wind_speed": 4.2,
         "sunshine": 0.0
     },
     {
-        "date": "2026-11-30",
-        "temperature_min": 1.1,
-        "temperature_max": 7.3,
-        "wind_speed": 3.4,
-        "sunshine": 1.16
+        "date": "2025-09-18",
+        "temperature_min": 15.7,
+        "temperature_max": 19.9,
+        "wind_speed": 4.6,
+        "sunshine": 0.0
     },
     {
-        "date": "2026-12-01",
-        "temperature_min": 3.4,
+        "date": "2025-09-19",
+        "temperature_min": 15.1,
+        "temperature_max": 24.8,
+        "wind_speed": 3.1,
+        "sunshine": 9.43
+    },
+    {
+        "date": "2025-09-20",
+        "temperature_min": 15.6,
+        "temperature_max": 24.6,
+        "wind_speed": 3.5,
+        "sunshine": 4.0
+    },
+    {
+        "date": "2025-09-21",
+        "temperature_min": 11.6,
+        "temperature_max": 18.8,
+        "wind_speed": 4.3,
+        "sunshine": 1.78
+    },
+    {
+        "date": "2025-09-22",
+        "temperature_min": 9.0,
+        "temperature_max": 16.0,
+        "wind_speed": 3.4,
+        "sunshine": 10.0
+    },
+    {
+        "date": "2025-09-23",
+        "temperature_min": 9.5,
+        "temperature_max": 17.5,
+        "wind_speed": 2.8,
+        "sunshine": 9.3
+    },
+    {
+        "date": "2025-09-24",
+        "temperature_min": 7.2,
+        "temperature_max": 16.0,
+        "wind_speed": 4.1,
+        "sunshine": 10.0
+    },
+    {
+        "date": "2025-09-25",
+        "temperature_min": 9.1,
+        "temperature_max": 15.8,
+        "wind_speed": 5.2,
+        "sunshine": 9.24
+    },
+    {
+        "date": "2025-09-26",
+        "temperature_min": 7.8,
+        "temperature_max": 17.0,
+        "wind_speed": 3.0,
+        "sunshine": 8.16
+    },
+    {
+        "date": "2025-09-27",
+        "temperature_min": 9.1,
+        "temperature_max": 17.6,
+        "wind_speed": 1.8,
+        "sunshine": 6.59
+    },
+    {
+        "date": "2025-09-28",
+        "temperature_min": 8.5,
+        "temperature_max": 18.9,
+        "wind_speed": 1.6,
+        "sunshine": 11.0
+    },
+    {
+        "date": "2025-09-29",
+        "temperature_min": 8.3,
+        "temperature_max": 18.3,
+        "wind_speed": 2.2,
+        "sunshine": 9.91
+    },
+    {
+        "date": "2025-09-30",
+        "temperature_min": 9.5,
+        "temperature_max": 18.1,
+        "wind_speed": 1.8,
+        "sunshine": 9.89
+    },
+    {
+        "date": "2025-10-01",
+        "temperature_min": 6.2,
+        "temperature_max": 16.6,
+        "wind_speed": 2.3,
+        "sunshine": 8.77
+    },
+    {
+        "date": "2025-10-02",
+        "temperature_min": 6.1,
+        "temperature_max": 17.5,
+        "wind_speed": 2.7,
+        "sunshine": 7.67
+    },
+    {
+        "date": "2025-10-03",
+        "temperature_min": 8.6,
+        "temperature_max": 12.4,
+        "wind_speed": 4.7,
+        "sunshine": 0.0
+    },
+    {
+        "date": "2025-10-04",
+        "temperature_min": 10.0,
+        "temperature_max": 15.6,
+        "wind_speed": 7.3,
+        "sunshine": 2.15
+    },
+    {
+        "date": "2025-10-05",
+        "temperature_min": 10.5,
+        "temperature_max": 12.7,
+        "wind_speed": 5.4,
+        "sunshine": 0.53
+    },
+    {
+        "date": "2025-10-06",
+        "temperature_min": 11.4,
+        "temperature_max": 14.5,
+        "wind_speed": 3.0,
+        "sunshine": 0.09
+    },
+    {
+        "date": "2025-10-07",
+        "temperature_min": 13.6,
+        "temperature_max": 16.8,
+        "wind_speed": 2.6,
+        "sunshine": 0.18
+    },
+    {
+        "date": "2025-10-08",
+        "temperature_min": 13.4,
+        "temperature_max": 16.7,
+        "wind_speed": 2.3,
+        "sunshine": 0.33
+    },
+    {
+        "date": "2025-10-09",
+        "temperature_min": 10.3,
+        "temperature_max": 16.0,
+        "wind_speed": 2.3,
+        "sunshine": 1.97
+    },
+    {
+        "date": "2025-10-10",
+        "temperature_min": 13.2,
+        "temperature_max": 17.9,
+        "wind_speed": 2.5,
+        "sunshine": 7.84
+    },
+    {
+        "date": "2025-10-11",
+        "temperature_min": 13.7,
+        "temperature_max": 15.6,
+        "wind_speed": 1.5,
+        "sunshine": 0.0
+    },
+    {
+        "date": "2025-10-12",
+        "temperature_min": 13.6,
+        "temperature_max": 15.5,
+        "wind_speed": 1.9,
+        "sunshine": 0.0
+    },
+    {
+        "date": "2025-10-13",
+        "temperature_min": 12.3,
+        "temperature_max": 16.1,
+        "wind_speed": 2.3,
+        "sunshine": 3.08
+    },
+    {
+        "date": "2025-10-14",
+        "temperature_min": 11.4,
+        "temperature_max": 16.4,
+        "wind_speed": 2.2,
+        "sunshine": 2.18
+    },
+    {
+        "date": "2025-10-15",
+        "temperature_min": 11.9,
+        "temperature_max": 13.7,
+        "wind_speed": 2.2,
+        "sunshine": 0.0
+    },
+    {
+        "date": "2025-10-16",
+        "temperature_min": 11.0,
+        "temperature_max": 14.6,
+        "wind_speed": 2.1,
+        "sunshine": 0.73
+    },
+    {
+        "date": "2025-10-17",
+        "temperature_min": 10.6,
+        "temperature_max": 13.9,
+        "wind_speed": 1.8,
+        "sunshine": 1.74
+    },
+    {
+        "date": "2025-10-18",
+        "temperature_min": 8.0,
+        "temperature_max": 13.2,
+        "wind_speed": 2.3,
+        "sunshine": 8.7
+    },
+    {
+        "date": "2025-10-19",
+        "temperature_min": 8.2,
+        "temperature_max": 14.5,
+        "wind_speed": 4.2,
+        "sunshine": 6.75
+    },
+    {
+        "date": "2025-10-20",
+        "temperature_min": 11.6,
+        "temperature_max": 15.9,
+        "wind_speed": 4.9,
+        "sunshine": 2.3
+    },
+    {
+        "date": "2025-10-21",
+        "temperature_min": 12.3,
+        "temperature_max": 14.6,
+        "wind_speed": 5.9,
+        "sunshine": 2.0
+    },
+    {
+        "date": "2025-10-22",
+        "temperature_min": 10.6,
+        "temperature_max": 14.8,
+        "wind_speed": 3.2,
+        "sunshine": 5.69
+    },
+    {
+        "date": "2025-10-23",
+        "temperature_min": 9.8,
+        "temperature_max": 13.9,
+        "wind_speed": 5.9,
+        "sunshine": 5.16
+    },
+    {
+        "date": "2025-10-24",
+        "temperature_min": 8.0,
+        "temperature_max": 11.5,
+        "wind_speed": 8.0,
+        "sunshine": 3.65
+    },
+    {
+        "date": "2025-10-25",
+        "temperature_min": 7.1,
+        "temperature_max": 11.7,
+        "wind_speed": 6.2,
+        "sunshine": 0.0
+    },
+    {
+        "date": "2025-10-26",
+        "temperature_min": 5.8,
+        "temperature_max": 10.9,
+        "wind_speed": 6.1,
+        "sunshine": 1.97
+    },
+    {
+        "date": "2025-10-27",
+        "temperature_min": 8.2,
+        "temperature_max": 11.1,
+        "wind_speed": 5.8,
+        "sunshine": 0.2
+    },
+    {
+        "date": "2025-10-28",
+        "temperature_min": 7.3,
+        "temperature_max": 13.3,
+        "wind_speed": 5.2,
+        "sunshine": 2.62
+    },
+    {
+        "date": "2025-10-29",
+        "temperature_min": 8.2,
+        "temperature_max": 12.5,
+        "wind_speed": 4.6,
+        "sunshine": 0.0
+    },
+    {
+        "date": "2025-10-30",
+        "temperature_min": 6.8,
+        "temperature_max": 12.6,
+        "wind_speed": 4.1,
+        "sunshine": 4.29
+    },
+    {
+        "date": "2025-10-31",
+        "temperature_min": 6.8,
+        "temperature_max": 12.6,
+        "wind_speed": 4.1,
+        "sunshine": 2.94
+    },
+    {
+        "date": "2025-11-01",
+        "temperature_min": 10.6,
+        "temperature_max": 13.3,
+        "wind_speed": 4.4,
+        "sunshine": 0.0
+    },
+    {
+        "date": "2025-11-02",
+        "temperature_min": 8.4,
+        "temperature_max": 13.1,
+        "wind_speed": 4.2,
+        "sunshine": 6.05
+    },
+    {
+        "date": "2025-11-03",
+        "temperature_min": 6.9,
+        "temperature_max": 12.0,
+        "wind_speed": 4.8,
+        "sunshine": 0.0
+    },
+    {
+        "date": "2025-11-04",
+        "temperature_min": 12.0,
+        "temperature_max": 15.3,
+        "wind_speed": 4.9,
+        "sunshine": 3.96
+    },
+    {
+        "date": "2025-11-05",
+        "temperature_min": null,
+        "temperature_max": null,
+        "wind_speed": null,
+        "sunshine": null
+    },
+    {
+        "date": "2025-11-06",
+        "temperature_min": 7.7,
+        "temperature_max": 13.6,
+        "wind_speed": 2.9,
+        "sunshine": 5.97
+    },
+    {
+        "date": "2025-11-07",
+        "temperature_min": 9.6,
+        "temperature_max": 16.5,
+        "wind_speed": 2.5,
+        "sunshine": 3.38
+    },
+    {
+        "date": "2025-11-08",
+        "temperature_min": 6.1,
+        "temperature_max": 15.1,
+        "wind_speed": 1.7,
+        "sunshine": 4.98
+    },
+    {
+        "date": "2025-11-09",
+        "temperature_min": 7.8,
+        "temperature_max": 13.4,
+        "wind_speed": 2.3,
+        "sunshine": 5.54
+    },
+    {
+        "date": "2025-11-10",
+        "temperature_min": 4.6,
+        "temperature_max": 11.2,
+        "wind_speed": 3.9,
+        "sunshine": 3.8
+    },
+    {
+        "date": "2025-11-11",
+        "temperature_min": 9.1,
+        "temperature_max": 12.1,
+        "wind_speed": 4.6,
+        "sunshine": 0.0
+    },
+    {
+        "date": "2025-11-12",
+        "temperature_min": 8.0,
+        "temperature_max": 14.5,
+        "wind_speed": 4.4,
+        "sunshine": 7.51
+    },
+    {
+        "date": "2025-11-13",
+        "temperature_min": 9.4,
+        "temperature_max": 13.9,
+        "wind_speed": 3.4,
+        "sunshine": 0.93
+    },
+    {
+        "date": "2025-11-14",
+        "temperature_min": 11.6,
+        "temperature_max": 12.7,
+        "wind_speed": 2.4,
+        "sunshine": 0.0
+    },
+    {
+        "date": "2025-11-15",
+        "temperature_min": 6.9,
+        "temperature_max": 10.8,
+        "wind_speed": 3.0,
+        "sunshine": 0.0
+    },
+    {
+        "date": "2025-11-16",
+        "temperature_min": 2.5,
+        "temperature_max": 7.7,
+        "wind_speed": 2.7,
+        "sunshine": 0.0
+    },
+    {
+        "date": "2025-11-17",
+        "temperature_min": 3.3,
+        "temperature_max": 9.3,
+        "wind_speed": 3.3,
+        "sunshine": 5.1
+    },
+    {
+        "date": "2025-11-18",
+        "temperature_min": 2.9,
+        "temperature_max": 7.1,
+        "wind_speed": 3.6,
+        "sunshine": 3.24
+    },
+    {
+        "date": "2025-11-19",
+        "temperature_min": 2.3,
+        "temperature_max": 5.7,
+        "wind_speed": 4.4,
+        "sunshine": 0.0
+    },
+    {
+        "date": "2025-11-20",
+        "temperature_min": -0.2,
+        "temperature_max": 4.9,
+        "wind_speed": 2.5,
+        "sunshine": 1.24
+    },
+    {
+        "date": "2025-11-21",
+        "temperature_min": -0.6,
+        "temperature_max": 5.2,
+        "wind_speed": 1.9,
+        "sunshine": 6.04
+    },
+    {
+        "date": "2025-11-22",
+        "temperature_min": -0.7,
+        "temperature_max": 3.3,
+        "wind_speed": 4.2,
+        "sunshine": 5.47
+    },
+    {
+        "date": "2025-11-23",
+        "temperature_min": -0.5,
+        "temperature_max": 3.1,
+        "wind_speed": 5.7,
+        "sunshine": 0.37
+    },
+    {
+        "date": "2025-11-24",
+        "temperature_min": 2.7,
+        "temperature_max": 6.2,
+        "wind_speed": 3.4,
+        "sunshine": 0.0
+    },
+    {
+        "date": "2025-11-25",
+        "temperature_min": -0.1,
+        "temperature_max": 7.4,
+        "wind_speed": 2.6,
+        "sunshine": 1.59
+    },
+    {
+        "date": "2025-11-26",
+        "temperature_min": 0.5,
+        "temperature_max": 4.9,
+        "wind_speed": 1.8,
+        "sunshine": 5.47
+    },
+    {
+        "date": "2025-11-27",
+        "temperature_min": 0.6,
+        "temperature_max": 6.6,
+        "wind_speed": 4.9,
+        "sunshine": 0.0
+    },
+    {
+        "date": "2025-11-28",
+        "temperature_min": 6.0,
+        "temperature_max": 8.9,
+        "wind_speed": 4.7,
+        "sunshine": 0.0
+    },
+    {
+        "date": "2025-11-29",
+        "temperature_min": 8.3,
+        "temperature_max": 9.8,
+        "wind_speed": 5.1,
+        "sunshine": 0.43
+    },
+    {
+        "date": "2025-11-30",
+        "temperature_min": 5.2,
+        "temperature_max": 8.9,
+        "wind_speed": 3.6,
+        "sunshine": 3.57
+    },
+    {
+        "date": "2025-12-01",
+        "temperature_min": 2.2,
+        "temperature_max": 6.2,
+        "wind_speed": 5.6,
+        "sunshine": 0.13
+    },
+    {
+        "date": "2025-12-02",
+        "temperature_min": 5.2,
+        "temperature_max": 7.4,
+        "wind_speed": 4.5,
+        "sunshine": 0.0
+    },
+    {
+        "date": "2025-12-03",
+        "temperature_min": 5.5,
+        "temperature_max": 8.4,
+        "wind_speed": 2.4,
+        "sunshine": 0.0
+    },
+    {
+        "date": "2025-12-04",
+        "temperature_min": 3.6,
+        "temperature_max": 7.8,
+        "wind_speed": 3.7,
+        "sunshine": 4.0
+    },
+    {
+        "date": "2025-12-05",
+        "temperature_min": 4.0,
         "temperature_max": 6.5,
+        "wind_speed": 2.8,
+        "sunshine": 0.0
+    },
+    {
+        "date": "2025-12-06",
+        "temperature_min": 4.2,
+        "temperature_max": 9.6,
+        "wind_speed": 5.4,
+        "sunshine": 0.0
+    },
+    {
+        "date": "2025-12-07",
+        "temperature_min": 8.0,
+        "temperature_max": 13.2,
+        "wind_speed": 5.0,
+        "sunshine": 0.0
+    },
+    {
+        "date": "2025-12-08",
+        "temperature_min": 10.0,
+        "temperature_max": 13.3,
+        "wind_speed": 5.0,
+        "sunshine": 0.0
+    },
+    {
+        "date": "2025-12-09",
+        "temperature_min": 10.9,
+        "temperature_max": 12.8,
+        "wind_speed": 4.6,
+        "sunshine": 0.0
+    },
+    {
+        "date": "2025-12-10",
+        "temperature_min": 9.0,
+        "temperature_max": 12.8,
+        "wind_speed": 4.9,
+        "sunshine": 1.34
+    },
+    {
+        "date": "2025-12-11",
+        "temperature_min": 7.6,
+        "temperature_max": 9.4,
+        "wind_speed": 3.4,
+        "sunshine": 2.37
+    },
+    {
+        "date": "2025-12-12",
+        "temperature_min": 7.0,
+        "temperature_max": 10.8,
+        "wind_speed": 3.0,
+        "sunshine": 0.0
+    },
+    {
+        "date": "2025-12-13",
+        "temperature_min": null,
+        "temperature_max": null,
+        "wind_speed": null,
+        "sunshine": null
+    },
+    {
+        "date": "2025-12-14",
+        "temperature_min": null,
+        "temperature_max": null,
+        "wind_speed": null,
+        "sunshine": null
+    },
+    {
+        "date": "2025-12-15",
+        "temperature_min": null,
+        "temperature_max": null,
+        "wind_speed": null,
+        "sunshine": null
+    },
+    {
+        "date": "2025-12-16",
+        "temperature_min": null,
+        "temperature_max": null,
+        "wind_speed": null,
+        "sunshine": null
+    },
+    {
+        "date": "2025-12-17",
+        "temperature_min": null,
+        "temperature_max": null,
+        "wind_speed": null,
+        "sunshine": null
+    },
+    {
+        "date": "2025-12-18",
+        "temperature_min": 5.4,
+        "temperature_max": 10.2,
+        "wind_speed": 5.9,
+        "sunshine": 0.0
+    },
+    {
+        "date": "2025-12-19",
+        "temperature_min": 5.4,
+        "temperature_max": 10.9,
+        "wind_speed": 4.0,
+        "sunshine": 1.09
+    },
+    {
+        "date": "2025-12-20",
+        "temperature_min": 2.4,
+        "temperature_max": 8.1,
+        "wind_speed": 2.4,
+        "sunshine": 0.58
+    },
+    {
+        "date": "2025-12-21",
+        "temperature_min": 5.1,
+        "temperature_max": 10.2,
+        "wind_speed": 3.0,
+        "sunshine": 5.48
+    },
+    {
+        "date": "2025-12-22",
+        "temperature_min": 2.5,
+        "temperature_max": 6.9,
+        "wind_speed": 3.3,
+        "sunshine": 3.78
+    },
+    {
+        "date": "2025-12-23",
+        "temperature_min": 2.5,
+        "temperature_max": 4.5,
         "wind_speed": 5.1,
         "sunshine": 0.0
+    },
+    {
+        "date": "2025-12-24",
+        "temperature_min": -1.1,
+        "temperature_max": 2.9,
+        "wind_speed": 5.7,
+        "sunshine": 7.0
+    },
+    {
+        "date": "2025-12-25",
+        "temperature_min": -4.3,
+        "temperature_max": -0.7,
+        "wind_speed": 5.5,
+        "sunshine": 7.0
+    },
+    {
+        "date": "2025-12-26",
+        "temperature_min": -5.3,
+        "temperature_max": 1.6,
+        "wind_speed": 3.3,
+        "sunshine": 7.0
+    },
+    {
+        "date": "2025-12-27",
+        "temperature_min": -3.6,
+        "temperature_max": 3.5,
+        "wind_speed": 2.5,
+        "sunshine": 1.18
+    },
+    {
+        "date": "2025-12-28",
+        "temperature_min": -2.3,
+        "temperature_max": 3.4,
+        "wind_speed": 1.4,
+        "sunshine": 5.78
+    },
+    {
+        "date": "2025-12-29",
+        "temperature_min": -3.1,
+        "temperature_max": 5.2,
+        "wind_speed": 1.7,
+        "sunshine": 0.0
+    },
+    {
+        "date": "2025-12-30",
+        "temperature_min": 0.2,
+        "temperature_max": 5.3,
+        "wind_speed": 2.6,
+        "sunshine": 6.73
+    },
+    {
+        "date": "2025-12-31",
+        "temperature_min": 1.9,
+        "temperature_max": 6.3,
+        "wind_speed": 3.2,
+        "sunshine": 2.58
     }
 ]

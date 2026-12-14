@@ -3,6 +3,10 @@ import csv
 import numpy as np
 from scipy.stats import t, f
 
+"""Run this first:
+python get_prices.py --start-date 2025-01-01 --end-date 2025-12-31
+python get_weather.py --start-date 2025-01-01 --end-date 2025-12-31"""
+
 # FUNCTIONS
 # Import data 
 def json_to_arrays(path, keys):

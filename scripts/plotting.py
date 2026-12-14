@@ -26,7 +26,7 @@ plt.savefig("../data/raw/wind_speed.png")
 fig1, ax1 = plt.subplots()
 ax1.scatter(sunshine, prices_v1)
 plt.title(f"Daily seconds of sunshine VS electricity price\n{f"(data from {start_date} to {end_date})"}")
-plt.xlabel("sunshine (s)")
+plt.xlabel("sunshine (h)")
 plt.ylabel(u"price (\N{euro sign})")
 plt.savefig("../data/processed/sunshineVSprice.png")
 

@@ -25,7 +25,7 @@ def run_stats(start_date, end_date):
         writer.writerow(headers)
 
     # Set budget
-    B = 1000
+    B = 999
 
     weather_variables = [("max_temp", max_temp), ("sunshine", sunshine), ("wind_speed", wind_speed)]
     permutations = {}

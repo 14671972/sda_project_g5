@@ -102,7 +102,7 @@ def daily_weather(raw_data: dict, suffix: str) -> list[dict]:
             "temperature_min": round(min(temperature), 1),
             "temperature_max": round(max(temperature), 1),
             "wind_speed": round(sum(wind) / len(wind), 1),
-            "sunshine": sum(sunshine)
+            "sunshine": round(sum(sunshine) / 3600, 2)
         })
 
     return weather

@@ -13,7 +13,11 @@ def json_to_arrays(path, keys):
     for key in keys:
         values = []
         for data_point in data:
-            values.append(data_point[key])
+            value = data_point[key]
+            # Missing values are stored as null in the json file, use NaN instead
+            if value is None and key != "date":
+                value = np.nan
+            values.append(value)
         arrays.append(np.array(values))
 
     return arrays
@@ -27,8 +31,16 @@ def align_by_date(dates_p, prices, dates_w, weather_variables):
     for i in range(len(dates_p)):
         for j in range(len(dates_w)):
             if dates_p[i] == dates_w[j]:
-                keep_p.append(i)
-                keep_w.append(j)
+
+                # Check if the price or one of the weather values is missing
+                missing = np.isnan(prices[i])
+                for variable in weather_variables:
+                    if np.isnan(variable[j]):
+                        missing = True
+
+                if not missing:
+                    keep_p.append(i)
+                    keep_w.append(j)
 
     aligned_weather = []
     for variable in weather_variables:
@@ -113,27 +125,20 @@ def print_model(name, fit, variable_names):
 
 keys_weather = ["date", "sunshine", "temperature_max", "wind_speed"]
 
-# 2025
-dates_p, prices = json_to_arrays("../data/raw/prices_2025.json", ["date", "price"])
-dates_w, sunshine, max_temp, wind_speed = json_to_arrays("../data/raw/historical_weather_2025.json", keys_weather)
+dates_p, prices = json_to_arrays("../data/raw/prices.json", ["date", "price"])
+dates_w, sunshine, max_temp, wind_speed = json_to_arrays("../data/raw/weather.json", keys_weather)
 dates, Y_2025, weather = align_by_date(dates_p, prices, dates_w, [sunshine, max_temp, wind_speed])
 sunshine, max_temp, wind_speed = weather
 
-# 2026
-dates_p, prices = json_to_arrays("../data/raw/prices_2026.json", ["date", "price"])
-dates_w, sunshine_2026, max_temp_2026, wind_speed_2026 = json_to_arrays("../data/raw/historical_weather_2026.json", keys_weather)
-dates_2026, Y_2026, weather = align_by_date(dates_p, prices, dates_w, [sunshine_2026, max_temp_2026, wind_speed_2026])
-sunshine_2026, max_temp_2026, wind_speed_2026 = weather
-
 n = len(Y_2025)
-print(f"Days used: 2025 = {n}, 2026 = {len(Y_2026)}")
+print(f"Days used (2025): {n}")
 
 # Explanatory variables (sunshine in hours)
 wind = wind_speed
 sun = sunshine / 3600
 temp = max_temp
 
-# Centered variables (minus the 2025 mean), used for the interaction and squared term
+# Centered variables
 wind_c = wind - np.mean(wind)
 sun_c = sun - np.mean(sun)
 temp_c = temp - np.mean(temp)

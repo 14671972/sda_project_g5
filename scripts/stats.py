@@ -1,65 +1,60 @@
 import numpy as np
-import datetime
 import matplotlib.pyplot as plt
 import csv
 
 from functions import *
 
-# Convert data from API's to arrays
-dates_p, prices = json_to_arrays("../data/raw/prices_2025.json", ["date", "price"])
-dates_w, sunshine, max_temp, wind_speed = json_to_arrays("../data/raw/historical_weather_2025.json", ["date", "sunshine", "temperature_max", "wind_speed"])
+def run_stats(start_date, end_date):
+    retrieve_data(start_date, end_date)
 
-# Find indices of missing dates in weather data
-missing_dates = []
+    # Convert data from API's to arrays
+    dates_p, prices = json_to_arrays("../data/raw/prices.json", ["date", "price"])
+    dates_w, sunshine, max_temp, wind_speed = json_to_arrays("../data/raw/weather.json", ["date", "sunshine", "temperature_max", "wind_speed"])
 
-start_date = datetime.date(2025, 1, 1)
-end_date = datetime.date(2025, 12, 31)
-delta = datetime.timedelta(days=1)
-while (start_date <= end_date):
-    if start_date not in dates_w:
-        missing_dates.append(np.where(dates_p == start_date))
-    start_date += delta
+    # Remove dates with missing weather or price data
+    prices_v1, dates_w, sunshine, max_temp, wind_speed = remove_missing_dates(
+        dates_p, prices, dates_w, sunshine, max_temp, wind_speed
+    )
 
-# Temporary, hard coded indices of the missing dates
-missing_dates = [218, 222, 309, 347, 348, 349, 350, 351]
+    # COMPUTING CORRELATIONS
 
-# Option 1: remove dates that do not have weather data
-prices_v1 = np.delete(prices, missing_dates)
-
-
-# COMPUTING CORRELATIONS
-
-# CSV file to store results
-headers = ["variable", "r", "p-value of r", "rho", "p-value of rho", "R2", "p-value of R2"]
-with open('../data/processed/correlation_results.csv', 'w', newline = '') as csvfile:
-    writer = csv.writer(csvfile, delimiter = ',')
-    writer.writerow(headers)
-
-# Set budget
-B = 1000
-
-weather_variables = [("max_temp", max_temp), ("sunshine", sunshine), ("wind_speed", wind_speed)]
-permutations = {}
-
-for variable_name, variable in weather_variables:
-
-    # Linear correlation
-    r = pearsonr_mod(variable, prices_v1)
-    p_val_r, permutations_r = permutation_test(variable, prices_v1, B, pearsonr_mod)
-
-    # Non-linear increasing correlation
-    rho = spearmanrho_mod(variable, prices_v1)
-    p_val_rho, permutations_rho = permutation_test(variable, prices_v1, B, spearmanrho_mod)
-
-    # Quadratic correlation
-    R2 = r_squared(variable, prices_v1)
-    p_val_R2, permutations_R2 = permutation_test(variable, prices_v1, B, r_squared)
-
-    # Store results in CSV file
-    results = [variable_name, r, p_val_r, rho, p_val_rho, R2, p_val_R2]
-    with open('../data/processed/correlation_results.csv', 'a', newline = '') as csvfile:
+    # CSV file to store results
+    headers = ["variable", "r", "p-value of r", "rho", "p-value of rho", "R2", "p-value of R2"]
+    with open('../data/processed/correlation_results.csv', 'w', newline = '') as csvfile:
         writer = csv.writer(csvfile, delimiter = ',')
-        writer.writerow(results)
+        writer.writerow(headers)
 
-    # Store permutations in list for plotting
-    permutations[variable_name] = [permutations_r, permutations_rho, permutations_R2]
+    # Set budget
+    B = 1000
+
+    weather_variables = [("max_temp", max_temp), ("sunshine", sunshine), ("wind_speed", wind_speed)]
+    permutations = {}
+
+    for variable_name, variable in weather_variables:
+
+        # Linear correlation
+        r = pearsonr_mod(variable, prices_v1)
+        p_val_r, permutations_r = permutation_test(variable, prices_v1, B, pearsonr_mod)
+
+        # Non-linear increasing correlation
+        rho = spearmanrho_mod(variable, prices_v1)
+        p_val_rho, permutations_rho = permutation_test(variable, prices_v1, B, spearmanrho_mod)
+
+        # Quadratic correlation
+        R2 = r_squared(variable, prices_v1)
+        p_val_R2, permutations_R2 = permutation_test(variable, prices_v1, B, r_squared)
+
+        # Store results in CSV file
+        results = [variable_name, r, p_val_r, rho, p_val_rho, R2, p_val_R2]
+        with open('../data/processed/correlation_results.csv', 'a', newline = '') as csvfile:
+            writer = csv.writer(csvfile, delimiter = ',')
+            writer.writerow(results)
+
+        # Store permutations in list for plotting
+        permutations[variable_name] = [permutations_r, permutations_rho, permutations_R2]
+
+    return dates_p, dates_w, prices, prices_v1, sunshine, max_temp, wind_speed, permutations
+
+
+if __name__ == "__main__":
+    run_stats(*parse_dates())

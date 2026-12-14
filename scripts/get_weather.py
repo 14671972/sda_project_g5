@@ -5,15 +5,11 @@ import argparse
 from zoneinfo import ZoneInfo
 
 
-# Get weather forecasts from API
-def get_weather(start_date: str, end_date: str, historical: bool = True) -> list[dict]:
+# Get historical weather forecasts from API
+def get_weather(start_date: str, end_date: str) -> list[dict]:
 
-    if historical:
-        url = "https://previous-runs-api.open-meteo.com/v1/forecast"
-        suffix = "_previous_day1"
-    else:
-        url = "https://api.open-meteo.com/v1/forecast"
-        suffix = ""
+    url = "https://previous-runs-api.open-meteo.com/v1/forecast"
+    suffix = "_previous_day1"
 
     params = {
         "latitude": 52.1008,
@@ -106,7 +102,7 @@ def daily_weather(raw_data: dict, suffix: str) -> list[dict]:
             "temperature_min": round(min(temperature), 1),
             "temperature_max": round(max(temperature), 1),
             "wind_speed": round(sum(wind) / len(wind), 1),
-            "sunshine": sum(sunshine)
+            "sunshine": round(sum(sunshine) / 3600, 2)
         })
 
     return weather
@@ -131,6 +127,7 @@ start_date = args.start_date or (
     end_date - datetime.timedelta(days=(args.days or 365) - 1)
 )
 
+
 # Validate date range
 if args.days is not None and (args.days < 1 or args.start_date is not None):
     parser.error("Use positive --days without --start-date")
@@ -138,69 +135,41 @@ if args.days is not None and (args.days < 1 or args.start_date is not None):
 if start_date > end_date or end_date > yesterday:
     parser.error("Invalid historical date range")
 
-
-# Get historical forecasts
-print(f"Getting historical forecasts from {start_date} to {end_date}")
-
 weather = get_weather(
     str(start_date - datetime.timedelta(days=1)),
     str(end_date + datetime.timedelta(days=1))
 )
 
+
+# Index available weather data by date
+weather_by_date = {day["date"]: day for day in weather}
+
 historical_weather = []
 
-# Keep only requested dates
-for day in weather:
-    if str(start_date) <= day["date"] <= str(end_date):
-        historical_weather.append(day)
 
-
-# Report missing historical days
-available_dates = [day["date"] for day in historical_weather]
-
+# Include all requested dates, even if data is missing
 day = start_date
 
 while day <= end_date:
 
-    if str(day) not in available_dates:
-        print(f"WARNING: Missing weather data for {day}")
+    date = str(day)
+
+    if date in weather_by_date:
+        historical_weather.append(weather_by_date[date])
+    else:
+        print(f"WARNING: Missing weather data for {date}")
+
+        historical_weather.append({
+            "date": date,
+            "temperature_min": None,
+            "temperature_max": None,
+            "wind_speed": None,
+            "sunshine": None
+        })
 
     day += datetime.timedelta(days=1)
 
-if not historical_weather:
-    raise ValueError("No complete historical forecasts returned")
-
 
 # Save historical forecasts
-with open("../data/raw/historical_weather_2026.json", "w") as f:
+with open("../data/raw/weather.json", "w") as f:
     json.dump(historical_weather, f, indent=4, allow_nan=False)
-
-
-# Get tomorrow's forecast
-tomorrow = now.date() + datetime.timedelta(days=1)
-day_after = tomorrow + datetime.timedelta(days=1)
-
-
-weather_forecast = get_weather(
-    str(now.date()),
-    str(day_after),
-    historical=False
-)
-
-forecast = None
-
-for day in weather_forecast:
-    if day["date"] == str(tomorrow):
-        forecast = day
-
-if forecast is None:
-    raise ValueError("Tomorrow's forecast is incomplete")
-
-forecast["issued_at"] = datetime.datetime.now(
-    ZoneInfo("Europe/Amsterdam")
-).isoformat(timespec="seconds")
-
-
-# Save tomorrow's forecast
-with open("forecast.json", "w") as f:
-    json.dump(forecast, f, indent=4, allow_nan=False)
